@@ -1,3 +1,6 @@
+## Syllabus Overview
+This is Lisa Jamhoury's section of ICM—Media. Here is the [Syllabus Overview](https://github.com/ITPNYU/ICM-2019-Media#syllabus-overview) for the course.
+
 ## Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
