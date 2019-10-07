@@ -19,7 +19,7 @@ Office hours link **need to do this**
 ## In-class Examples
 I save all of my in-class p5js examples in the web editor. You can see a [full list here](https://editor.p5js.org/lisajamhoury/sketches). 
 
-## How to turn in your homework assignments
+## Homework Assignments
 Assignments are due the night before class each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I absolutely prefer tentative work with good documentation to work that is turned in late.
 
 Use [this form](https://forms.gle/EcDu1cv6eu5GgxRF9) to turn in your homework assignments. 
