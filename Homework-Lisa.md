@@ -24,7 +24,7 @@ Use [this form](https://forms.gle/EcDu1cv6eu5GgxRF9) to turn in your homework as
 Here's the [spreadsheet with everyone's responses](https://docs.google.com/spreadsheets/d/15rSoKcMUM2Ec_p5heiNvRKK-MB6m1aY4KWdRVcDpexI/edit?usp=sharing).
 
 ## Homework Roulette 
-Each week an unbiased algorithm will choose 3-4 students to present their homework to class. The students presenting will be listed on the board at the start of class so they can take a few minutes to prepare before class starts. This is an _informal_ five-minute presentation of documentation, code, questions and class feedback. 
+Each week an unbiased algorithm will choose 3-4 students to present their homework to class. The students presenting will be listed on the board at the start of class so they can take a few minutes to prepare before class starts. This is an _informal_ five-minute presentation of documentation, code, questions and class feedback. There are 18 students in class, so we'll have 4 present in classes 2-4, and 3 present in classes 5-6. 
 
 If you know you will be traveling late in the semester, please let me know as soon as you can so you can present in an earlier class. 
 
