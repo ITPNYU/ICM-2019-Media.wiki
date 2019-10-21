@@ -23,7 +23,3 @@
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
- 
-
-### Add Your Homework
-* Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
