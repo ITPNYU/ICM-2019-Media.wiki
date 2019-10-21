@@ -3,8 +3,8 @@
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
    - [So many ways to create images!]()
    - [field of red with point()s]()
-   - [createImage()]
-   - [loadPixels()]
+   - [createImage()]()
+   - [loadPixels()]()
    - [brightener]()
    - [pointillist mirror]()
    - [2-tone mirror]()
