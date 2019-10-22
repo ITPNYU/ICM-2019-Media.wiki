@@ -34,3 +34,31 @@ If you know you will be traveling late in the semester, please let me know as so
 
 ## Support
 If you find yourself struggling, remember that you have many forms of support that you can take advantage of at ITP. Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm), look out for the [office hours and help sessions](https://itp.nyu.edu/residents/contact-the-residents/) that the residents offer. You can find [my office hours here](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) and my email is lisa.jamhoury@nyu.edu.
+
+# Class Notes 
+
+## Week 1 — Oct 23, 2019
+
+***
+
+***
+
+### Assignments 
+
+* [Complete this worksheet](https://docs.google.com/document/d/1tBXYZOGyejV3OoSzJ3FJA3PpS8GkchIBAGAuPYpexIo/edit?usp=sharing)
+* Make a sketch using an image, video or live video (webcam) at the pixel level. Consider making an interactive "mirror" using the webcam. How can you manipulate the pixels to surprise, delight, upset or confuse the user?   
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
+
+### Read / Watch for Next Class 
+
+* [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.)
+* [Hue, value, saturation](http://learn.leighcotnoir.com/artspeak/elements-color/hue-value-saturation/)
+* [Examples for Computational Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+* Optional — [More Tutorials and Examples](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#more-tutorials-and-examples)
+* [GAN 2.0: NVIDIA’s Hyperrealistic Face Generator](https://syncedreview.com/2018/12/14/gan-2-0-nvidias-hyperrealistic-face-generator/) v. [How Da Vinci 'Augmented Reality'—More Than 500 Years Ago](https://www.theatlantic.com/video/index/542025/leonardo-da-vinci-augmented-reality-mona-lisa/)
+* [What is Machine Learning?](https://www.youtube.com/watch?v=LvIa0-ZKCrc) 
+* Optional — If you want to go deeper [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
+* Optional — If you want to go deeper [A Beginner's Guide to Machine Learning with ml5.js](https://www.youtube.com/watch?v=jmznx0Q1fP0) 
+
+
