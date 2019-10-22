@@ -14,7 +14,8 @@ Please be on time! I fear 9am like the rest of you, but I promise not to keep yo
 ## Lisa's Contact 
 
 lisa.jamhoury@nyu.edu
-Office hours link **need to do this**
+
+[Office hours link](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) 
 
 ## In-class Examples
 I save all of my in-class p5js examples in the web editor. You can see a [full list here](https://editor.p5js.org/lisajamhoury/sketches). 
