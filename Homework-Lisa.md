@@ -15,7 +15,7 @@ Please be on time! I fear 9am like the rest of you, but I promise not to keep yo
 
 lisa.jamhoury@nyu.edu
 
-[Office hours link](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) 
+[office hours link](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) Wed 3-5pm
 
 ## In-class Examples
 I save all of my in-class p5js examples in the web editor. You can see a [full list here](https://editor.p5js.org/lisajamhoury/sketches). 
@@ -33,4 +33,4 @@ Each week an unbiased algorithm will choose 3-4 students to present their homewo
 If you know you will be traveling late in the semester, please let me know as soon as you can so you can present in an earlier class. 
 
 ## Support
-If you find yourself struggling, remember that you have many forms of support that you can take advantage of at ITP. Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm), look out for the [office hours and help sessions](https://itp.nyu.edu/residents/contact-the-residents/) that the residents offer. You can find my office hours here **[ADD MY OFFICE HOURS]** and my email is lisa.jamhoury@nyu.edu.
+If you find yourself struggling, remember that you have many forms of support that you can take advantage of at ITP. Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm), look out for the [office hours and help sessions](https://itp.nyu.edu/residents/contact-the-residents/) that the residents offer. You can find [my office hours here](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) and my email is lisa.jamhoury@nyu.edu.
