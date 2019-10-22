@@ -9,7 +9,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. Post blog documentation: Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, put your energy into writing about what didn't work and what you did to try to solve it.
 
 ## Attendance
-Please be on time! I fear 9am like the rest of you, but I promise not to keep you late, which means I will start class at 9am on the dot so we have enough time to get through all class material. Remember, two unexcused absences is cause for failing the class. (An unexcused lateness of 10 minutes or more is equivalent to 1/2 an absence.) For more, review the [Class Policies](https://github.com/ITPNYU/ICM-2019-Media#policies).
+Please be on time! I fear 9am like the rest of you, but I promise not to keep you late, which means I will start class at 9am on the dot so we have enough time to get through all class material. Please review the attendance and participation requirements under [Class Policies](https://github.com/ITPNYU/ICM-2019-Media#policies).
 
 ## Lisa's Contact 
 
