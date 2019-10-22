@@ -39,10 +39,6 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ## Week 1 — Oct 23, 2019
 
-***
-
-***
-
 ### Assignments 
 
 * [Complete this worksheet](https://docs.google.com/document/d/1tBXYZOGyejV3OoSzJ3FJA3PpS8GkchIBAGAuPYpexIo/edit?usp=sharing)
