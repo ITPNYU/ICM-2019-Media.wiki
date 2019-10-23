@@ -1,0 +1,126 @@
+## Guidelines
+
+A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
+
+1. Do the assignment.
+2. Contribute a question.
+3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+
+
+## E-mail Allison
+
+    aparrish@nyu.edu
+
+## Allison's in-class examples
+
+I save all of my in-class p5js examples in the web editor. [You can see a full list here](https://alpha.editor.p5js.org/allison.parrish/sketches).
+
+## How to turn in your homework assignments
+
+Assignments are due *before class begins* each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I *infinitely* prefer inchoate or tentative work to work that is turned in late.
+
+[Use this form](https://forms.gle/tB1mFyXAdouAwx7f8) to turn in your homework assignments.
+
+## Scratch document for in-class collaboration
+
+[This is a scratch document for in-class collaboration](https://docs.google.com/document/d/1WyaXei6NnpefHwBwBytSjxya0mLHvBx6aoJXX62s7bE/edit?usp=sharing), like sharing links to our sketches, asking questions, etc. I might ask you to add a link to your web editor sketch when we do in-class workshops and exercises.
+
+## Week 1: Images and pixels
+
+Allison's notes:
+
+* [Media: Images and sound](http://creative-coding.decontextualize.com/media/)
+* [Working with video](http://creative-coding.decontextualize.com/video/)
+
+See also:
+
+* Chapter 7 in Getting Started with p5.js.
+* [p5.js sound tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+* [p5.js video and pixels tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+* [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
+* [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
+
+As always, all in-class examples can be browsed [here](https://alpha.editor.p5js.org/allison.parrish/sketches).
+
+Media used in class:
+
+* [transit.mov](http://static.decontextualize.com/transit.mov) (swiped from Shiffman's examples) 
+* ["I was wrong"](http://creative-coding.decontextualize.com/sketches/iwaswrong.mp4)
+* Kitty: [JPEG version](http://creative-coding.decontextualize.com/sketches/kitty.jpg) and [PNG version](http://creative-coding.decontextualize.com/sketches/kitty_transparent.png) ([original, used under creative commons license](https://www.flickr.com/photos/makoto-suzuki/8750156403))
+* [Filet-O-Fish](https://commons.wikimedia.org/wiki/File:Filet-O-Fish_transparent.png)
+
+### Assignment
+
+Due in two weeks. Make a project that manipulates images or video on the pixel level. Some inspiration:
+
+* [Camille Utterback](http://camilleutterback.com/category/projects/)
+* [Golan Levin](http://www.flong.com/projects/)
+* [Zach Lieberman](http://thesystemis.com/projects/)
+* [Danny Rozin](http://www.smoothware.com/danny/)
+* [Nam June Paik](https://www.youtube.com/results?search_query=nam+june+paik)
+
+Examples:
+
+* [Basic Video Capture](https://alpha.editor.p5js.org/icm/sketches/rkmkoUTaW)
+* [Photobooth](https://alpha.editor.p5js.org/icm/sketches/Sy6QiI6ab)
+* [Movie playback](https://alpha.editor.p5js.org/projects/Hks-DtA1x)
+* [Slitscan](https://alpha.editor.p5js.org/icm/sketches/ryYqoI6pW)
+* [Brightness mirror](https://alpha.editor.p5js.org/icm/sketches/SyeOs86a-)
+* [Checkbox mirror](https://alpha.editor.p5js.org/icm/sketches/SkNnoIT6Z)
+* [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
+* [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_video)
+
+## Week 2: Video
+
+* Color modes
+* Copying pixels
+* Slit-scan cameras
+* Off-screen graphics
+* PoseNet example
+
+## Week 3: Sound as data
+
+* Microphone input
+* FFT analysis
+* Pitch detection with ml5js
+
+Inspiration:
+
+* [Mileece](https://vimeo.com/mileece)
+
+Media used in class:
+
+* [Meow](http://creative-coding.decontextualize.com/sketches/meow.mp3) ([source](https://freesound.org/people/Yoyodaman234/sounds/156643/))
+* [Kick](http://creative-coding.decontextualize.com/sketches/kick.mp3), [snare](http://creative-coding.decontextualize.com/sketches/snare.mp3), [hihat](http://creative-coding.decontextualize.com/sketches/hihat.mp3)
+
+### Assignment
+
+TK.
+
+Examples:
+
+* [play and pause music](https://alpha.editor.p5js.org/projects/Sy_UotCye)
+* [sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
+* [major scale](https://alpha.editor.p5js.org/projects/rJ-yV90Jx)
+* [mic input](https://alpha.editor.p5js.org/icm/sketches/SkiKjDTaZ)
+* [FFT Spectrum](http://alpha.editor.p5js.org/icm/sketches/Bk43svaaZ)
+* [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
+* [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
+
+## Week 4: Sound as media
+
+* [Media: Images and sound](http://creative-coding.decontextualize.com/media/)
+* Programming melodies and rhythms
+
+## Week 5: Text
+
+* [Text and type](http://creative-coding.decontextualize.com/text-and-type/)
+* [Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
+
+## Week 6: Data
+
+* Loading external data sources
+
+## Week 7: Final project presentations
+
+More info TK.
