@@ -2,13 +2,13 @@
 * RESOURCES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
    - [So many ways to create images!]()
-   - [field of red with point()s]()
-   - [createImage()]()
-   - [loadPixels()]()
-   - [brightener]()
-   - [pointillist mirror]()
-   - [2-tone mirror]()
-   - [erase the middle]()
+   - [field of red with point()s](https://editor.p5js.org/icm4.0/sketches/BtLHTr3OO)
+   - [createImage()](https://editor.p5js.org/icm4.0/sketches/se0pFcqro)
+   - [loadPixels() and pixels[]](https://editor.p5js.org/icm4.0/sketches/mOtPM_Vst)
+   - [brightener](https://editor.p5js.org/icm4.0/sketches/Gkj2GT6Ri)
+   - [pointillist mirror](https://editor.p5js.org/icm4.0/sketches/TI4Qf6W5W)
+   - [2-tone pointillist mirror](https://editor.p5js.org/icm4.0/sketches/rYmGGORct)
+   - [erase the middle](https://editor.p5js.org/icm4.0/sketches/xQ0pjPLxl)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1ltU9hIPyVjleNG0wP4yzfT6FjdtIVbbSx5FjO863OOs/edit?usp=sharing).
