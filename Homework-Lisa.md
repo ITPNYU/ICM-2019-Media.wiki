@@ -42,6 +42,12 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/18w_d6vN3JisifdUDOx2Su3VOC_zNXrgtNWczYvmMETA/edit?usp=sharing)
+* Class Example 1 — [Color Picker with Cat Image, get() and set()](https://editor.p5js.org/lisajamhoury/sketches/3EJL_9CyI)
+* Class Example 2 — [A More Purple Cat](https://editor.p5js.org/lisajamhoury/sketches/-xbX1dRF4)
+* Class Example 3 — [Webcam — Pixels Captured and Reversed](https://editor.p5js.org/lisajamhoury/sketches/SOtCmkD7Q)
+* Class Example 4 — [Webcam — Red Dots](https://editor.p5js.org/lisajamhoury/sketches/cJNnRw6vs) We didn't get to this example in class, but please take a quick look at it for another idea of how to use the webcam pixel array. 
+* If you didn't watch it in prep for class, I'd recommend this Shiffman Video for some more ideas for homework: [11.4 Brightness Mirror](https://www.youtube.com/watch?v=rNqaw8LT2ZU&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+
 
 ### Assignments 
 
