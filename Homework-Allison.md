@@ -51,7 +51,9 @@ Media used in class:
 
 ### Assignment
 
-Due in two weeks. Make a project that manipulates images or video on the pixel level. Some inspiration:
+First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md).
+
+Due in two weeks: Make a project that manipulates images or video on the pixel level. Some inspiration:
 
 * [Camille Utterback](http://camilleutterback.com/category/projects/)
 * [Golan Levin](http://www.flong.com/projects/)
