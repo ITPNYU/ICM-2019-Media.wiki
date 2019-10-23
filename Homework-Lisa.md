@@ -46,7 +46,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * Class Example 2 — [A More Purple Cat](https://editor.p5js.org/lisajamhoury/sketches/-xbX1dRF4)
 * Class Example 3 — [Webcam — Pixels Captured and Reversed](https://editor.p5js.org/lisajamhoury/sketches/SOtCmkD7Q)
 * Class Example 4 — [Webcam — Red Dots](https://editor.p5js.org/lisajamhoury/sketches/cJNnRw6vs) We didn't get to this example in class, but please take a quick look at it for another idea of how to use the webcam pixel array. 
-* If you didn't watch it in prep for class, I'd recommend the [Shiffman Videos here](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md#ways-to-play-with-pixels) for some more ideas for homework. 11.4 Brightness Mirror](https://www.youtube.com/watch?v=rNqaw8LT2ZU&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) is particularly great and will explain Example 4 above.  
+* If you didn't watch it in prep for class, I'd recommend the [Shiffman Videos here](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md#ways-to-play-with-pixels) for some more ideas for homework. [11.4 Brightness Mirror](https://www.youtube.com/watch?v=rNqaw8LT2ZU&feature=youtu.be&list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) is particularly great and will explain Example 4 above.  
 
 
 ### Assignments 
