@@ -48,6 +48,7 @@ Media used in class:
 * ["I was wrong"](http://creative-coding.decontextualize.com/sketches/iwaswrong.mp4)
 * Kitty: [JPEG version](http://creative-coding.decontextualize.com/sketches/kitty.jpg) and [PNG version](http://creative-coding.decontextualize.com/sketches/kitty_transparent.png) ([original, used under creative commons license](https://www.flickr.com/photos/makoto-suzuki/8750156403))
 * [Filet-O-Fish](https://commons.wikimedia.org/wiki/File:Filet-O-Fish_transparent.png)
+* [Charon](http://creative-coding.decontextualize.com/sketches/charon.jpg)
 
 ### Assignment
 
