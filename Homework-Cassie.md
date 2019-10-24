@@ -14,7 +14,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
 ## Week 8
-* RESOURCES FROM CLASS:
+* SKETCHES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
    - [So many ways to create images!]()
    - [field of red with point()s]()
@@ -24,6 +24,23 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    - [pointillist mirror]()
    - [2-tone mirror]()
    - [erase the middle]()
+
+* RESOURCES FROM CLASS:
+   *   [Pixel on Wikipedia](https://en.wikipedia.org/wiki/Pixel)
+   *   [Chuck Close - Portrait of Kara Walker](https://en.wikipedia.org/wiki/Kara_Walker#/media/File:86thStreet-_Chuck_Close,_Subway_Portraits_(31374025090).jpg)
+   *   [David Hockney - Joiners](https://www.juxtapoz.com/news/photography/david-hockney-s-joiners/)
+   *   [Jenny Odell - Garbage Selfie](http://www.jennyodell.com/garbage.html)
+   *   [Nam June Paik - Electronic Superhighway](https://www.youtube.com/watch?v=kZWgSOTn0us)
+   *   [Golan Levin’s list of Slit Scanning works](http://www.flong.com/texts/lists/slit_scan/)
+       *   [p5.js example](https://editor.p5js.org/cassie/sketches/HkMvMMaom)
+   *   [Danny Rozin](http://www.smoothware.com/danny/)
+   *   [Liu Chang - Flickering Existence](http://www.liuchang.work/#/flickering-existence/)
+   *   [Melanie Hoff - Decodelia](https://melanie-hoff.com/DECODELIA/)
+   *   [19th and 20th century art algorithms](http://cse.iitkgp.ac.in/~pvchowdhary/viscom_project.pdf)
+   *   [Generative Design - P4 Image](http://www.generative-gestaltung.de/2/)
+   *   Ml5.js
+       *   [https://learn.ml5js.org/docs/#/reference/posenet](https://learn.ml5js.org/docs/#/reference/posenet)
+       *   [https://learn.ml5js.org/docs/#/reference/bodypix](https://learn.ml5js.org/docs/#/reference/bodypix)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13U0jOjax5QpsZdckNF43GGMXgR63uSGDHQ4D5ylR54Y/edit?usp=sharing).
