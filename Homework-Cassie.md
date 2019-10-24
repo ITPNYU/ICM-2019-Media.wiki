@@ -38,9 +38,9 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    *   [Melanie Hoff - Decodelia](https://melanie-hoff.com/DECODELIA/)
    *   [19th and 20th century art algorithms](http://cse.iitkgp.ac.in/~pvchowdhary/viscom_project.pdf)
    *   [Generative Design - P4 Image](http://www.generative-gestaltung.de/2/)
-   *   Ml5.js
-       *   [https://learn.ml5js.org/docs/#/reference/posenet](https://learn.ml5js.org/docs/#/reference/posenet)
-       *   [https://learn.ml5js.org/docs/#/reference/bodypix](https://learn.ml5js.org/docs/#/reference/bodypix)
+   *   ml5.js
+       *   [Posenet](https://learn.ml5js.org/docs/#/reference/posenet)
+       *   [Bodypix](https://learn.ml5js.org/docs/#/reference/bodypix)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/13U0jOjax5QpsZdckNF43GGMXgR63uSGDHQ4D5ylR54Y/edit?usp=sharing).
