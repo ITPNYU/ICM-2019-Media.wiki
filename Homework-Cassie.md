@@ -43,9 +43,9 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
        *   [Bodypix](https://learn.ml5js.org/docs/#/reference/bodypix)
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/13U0jOjax5QpsZdckNF43GGMXgR63uSGDHQ4D5ylR54Y/edit?usp=sharing).
-   - Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level.
-   - Groups:
+   * [Complete this worksheet](https://docs.google.com/document/d/13U0jOjax5QpsZdckNF43GGMXgR63uSGDHQ4D5ylR54Y/edit?usp=sharing).
+   * Work in pairs. Due in 2 weeks. Create and/or manipulate an image or video at the pixel level.
+   * Groups:
        1. Sam and Neta
        2. Jan and Will
        3. Ruixuan and Aditya
@@ -54,8 +54,8 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
        6. Fernando and Lanni
        7. Name (Atchareeya)and Ashwita
        8. Patrick and Vanessa
-   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+   * Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   * Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
 
 * READ AND WATCH:
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
