@@ -16,14 +16,13 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 ## Week 8
 * SKETCHES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
-   - [So many ways to create images!]()
-   - [field of red with point()s]()
-   - [createImage()]()
-   - [loadPixels()]()
-   - [brightener]()
-   - [pointillist mirror]()
-   - [2-tone mirror]()
-   - [erase the middle]()
+   - [Creating images and videos](https://editor.p5js.org/cassie/sketches/umh9Nh24y)
+   - [field of red with point()s](https://editor.p5js.org/cassie/sketches/1TBIsqptM)
+   - [loadPixels()](https://editor.p5js.org/cassie/sketches/KjkpKatXN)
+   - [brightener](https://editor.p5js.org/cassie/sketches/NQG_1kD9q)
+   - [pointillist mirror](https://editor.p5js.org/cassie/sketches/KZhmJJbV9)
+   - [2-tone mirror](https://editor.p5js.org/cassie/sketches/phc9L1wBo)
+   - [circle mirror](https://editor.p5js.org/cassie/sketches/bOeWly4kZ)
 
 * RESOURCES FROM CLASS:
    *   [Pixel on Wikipedia](https://en.wikipedia.org/wiki/Pixel)
@@ -38,7 +37,8 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    *   [Melanie Hoff - Decodelia](https://melanie-hoff.com/DECODELIA/)
    *   [19th and 20th century art algorithms](http://cse.iitkgp.ac.in/~pvchowdhary/viscom_project.pdf)
    *   [Generative Design - P4 Image](http://www.generative-gestaltung.de/2/)
-   *   ml5.js
+   *   [Lillian Schwartz and Ken Knowlton - Pixillation](https://editor.p5js.org/cassie/sketches/bOeWly4kZ)
+   *   [ml5.js](https://ml5js.org/)
        *   [Posenet](https://learn.ml5js.org/docs/#/reference/posenet)
        *   [Bodypix](https://learn.ml5js.org/docs/#/reference/bodypix)
 
