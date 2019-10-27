@@ -25,4 +25,5 @@
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
+* Na -- Is there a way to fit an image to the canvas without hardcoding or changing the ratio?
 
