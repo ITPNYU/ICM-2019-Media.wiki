@@ -25,6 +25,7 @@
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
+* Is there a way to change the pixel array storage mode such that it only stores three values on a grayscale for black and white images? Ex. the values would be x, y and grayscale value on 0-255 scale -Ben
 
 ***
 
