@@ -15,7 +15,7 @@ Please be on time! I fear 9am like the rest of you, but I commit to ending class
 
 lisa.jamhoury@nyu.edu
 
-[office hours link](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) Wed 3-5pm
+[office hours link](https://calendar.google.com/calendar/selfsched?sstoken=UUlFdHBUdGtNZlpEfGRlZmF1bHR8NGM3YjcyZWMxYWNkZDc1M2YxMTE5MjFjNWU5ODVkMjY) Wed 1—3pm
 
 ## In-class Examples
 I save all of my in-class p5js examples in the web editor. You can see a [full list here](https://editor.p5js.org/lisajamhoury/sketches). 
