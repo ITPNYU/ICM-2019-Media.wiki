@@ -75,6 +75,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * Class Example 1 — [HSB Background Hue](https://editor.p5js.org/lisajamhoury/sketches/8U1c8QtC4)
 * Class Example 2 — [Rainbow Clover — HSB/translate/rotate](https://editor.p5js.org/lisajamhoury/sketches/sQWlL_NwF)
 * Class Example 3 — [Gradient — lerpColor](https://editor.p5js.org/lisajamhoury/sketches/Vhs7FzKaw)
+* Class Example 4 — [Water Ripple in p5](https://editor.p5js.org/lisajamhoury/sketches/fE92-tS1o)
 
 ### Reference Links from Questions/Homework
 
@@ -84,6 +85,8 @@ If you find yourself struggling, remember that you have many forms of support th
 * [16.1: let vs var - Topics of JavaScript/ES6](https://www.youtube.com/watch?v=q8SHaDQdul0&vl=en)
 * [Difference between HSB/HSV and HSL](https://en.wikipedia.org/wiki/HSL_and_HSV)
 * [More Convolution Examples—to go with 10.6: Pixel Neighbors Tutorial](https://en.wikipedia.org/wiki/Kernel_(image_processing))
+* [ml5.js website](https://ml5js.org/)
+* [2D Arrays — Processing Explanation](https://processing.org/tutorials/2darray/) / [p5.js Explanation](https://p5js.org/examples/arrays-array-2d.html)
 
 ### Assignments 
 
