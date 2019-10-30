@@ -75,7 +75,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * Class Example 1 — [HSB Background Hue](https://editor.p5js.org/lisajamhoury/sketches/8U1c8QtC4)
 * Class Example 2 — [Rainbow Clover — HSB/translate/rotate](https://editor.p5js.org/lisajamhoury/sketches/sQWlL_NwF)
 * Class Example 3 — [Gradient — lerpColor](https://editor.p5js.org/lisajamhoury/sketches/Vhs7FzKaw)
-* Class Example 4 — [Water Ripple in p5](https://editor.p5js.org/lisajamhoury/sketches/fE92-tS1o) | * [2D Arrays — Explanation](https://processing.org/tutorials/2darray/) | [p5.js Explanation](https://p5js.org/examples/arrays-array-2d.html)
+* Class Example 4 — [Water Ripple in p5](https://editor.p5js.org/lisajamhoury/sketches/fE92-tS1o) | [2D Arrays — Explanation](https://processing.org/tutorials/2darray/) | [p5.js Explanation](https://p5js.org/examples/arrays-array-2d.html)
 
 ### Reference Links from Questions/Homework
 
