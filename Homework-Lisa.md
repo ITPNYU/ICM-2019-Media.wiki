@@ -72,10 +72,23 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1797Imu0ZftfLOEKlBpfe2tnPHV-QKAXp6AAFY5YRdhM/edit?usp=sharing) 
+* Class Example 1 — [HSB Background Hue](https://editor.p5js.org/lisajamhoury/sketches/8U1c8QtC4)
+* Class Example 2 — [Rainbow Clover — HSB/translate/rotate](https://editor.p5js.org/lisajamhoury/sketches/sQWlL_NwF)
+* Class Example 3 — [Gradient — lerpColor](https://editor.p5js.org/lisajamhoury/sketches/Vhs7FzKaw)
+
+### Reference Links from Questions/Homework
+
+* [Running p5 locally with SimpleHTTPServer](https://github.com/processing/p5.js/wiki/Local-server)
+* [Terminal Navigation Basics](https://computers.tutsplus.com/tutorials/navigating-the-terminal-a-gentle-introduction--mac-3855)
+* [The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+* [16.1: let vs var - Topics of JavaScript/ES6](https://www.youtube.com/watch?v=q8SHaDQdul0&vl=en)
+* [Difference between HSB/HSV and HSL](https://en.wikipedia.org/wiki/HSL_and_HSV)
+* [More Convolution Examples—to go with 10.6: Pixel Neighbors Tutorial](https://en.wikipedia.org/wiki/Kernel_(image_processing))
 
 ### Assignments 
 
 * [Complete this worksheet](https://docs.google.com/document/d/1oo0Uvw9KKBZAiChNRY5RBGr47wkvU5x0gv0TpytvO4s/edit?usp=sharing)
+* Choose between Option 1 and 2 below. You only need to do one!
 * OPTION 1: Continue working on your sketch from last week. Integrate something you learned in class this week. For example, how can you use color to change the mood or meaning of your sketch? 
 * OPTION 2: Create a sketch that uses color. The sketch must be interactive or develop over time. Can you use color to evoke a specific feeling? Or a series of changing emotions as the sketch progresses?   
 * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
