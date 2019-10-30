@@ -81,6 +81,11 @@ Examples:
 * Off-screen graphics
 * PoseNet example
 
+### Assignment
+
+* [Review materials on sound for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
+* Complete work on your assignment (see last week's description). Turn in with blog post.
+
 ## Week 3: Sound as data
 
 * Microphone input
