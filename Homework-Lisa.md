@@ -85,7 +85,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [16.1: let vs var - Topics of JavaScript/ES6](https://www.youtube.com/watch?v=q8SHaDQdul0&vl=en)
 * [Difference between HSB/HSV and HSL](https://en.wikipedia.org/wiki/HSL_and_HSV)
 * [More Convolution Examples—to go with 10.6: Pixel Neighbors Tutorial](https://en.wikipedia.org/wiki/Kernel_(image_processing))
-* [ml5.js website](https://ml5js.org/)
+* [ml5.js website](https://ml5js.org/) | [Style Transfer p5 Example](https://editor.p5js.org/ml5/sketches/StyleTransfer_Image)
 
 
 ### Assignments 
