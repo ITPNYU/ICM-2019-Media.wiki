@@ -27,4 +27,5 @@
 * Your question here
 * Na -- Is there a way to fit an image to the canvas without hardcoding or changing the ratio?
 * Pippa -- Are the periods in pixels related to periods in object arrays?
+* Christina -- Can we review the parameters get()? I struggled to make cat.set(x, y, [0, 0, 0, 0]) erase a line in the worksheet.
 
