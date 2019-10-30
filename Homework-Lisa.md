@@ -67,4 +67,24 @@ If you find yourself struggling, remember that you have many forms of support th
 * Optional — If you want to go deeper [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
 * Optional — If you want to go deeper [A Beginner's Guide to Machine Learning with ml5.js](https://www.youtube.com/watch?v=jmznx0Q1fP0) 
 
+## Week 2 — Oct 30, 2019
 
+### Class Notes
+
+* [Google Slides](https://docs.google.com/presentation/d/1797Imu0ZftfLOEKlBpfe2tnPHV-QKAXp6AAFY5YRdhM/edit?usp=sharing) 
+
+### Assignments 
+
+* [Complete this worksheet](https://docs.google.com/document/d/1oo0Uvw9KKBZAiChNRY5RBGr47wkvU5x0gv0TpytvO4s/edit?usp=sharing)
+* OPTION 1: Continue working on your sketch from last week. Integrate something you learned in class this week. For example, how can you use color to change the mood or meaning of your sketch? 
+* OPTION 2: Create a sketch that uses color. The sketch must be interactive or develop over time. Can you use color to evoke a specific feeling? Or a series of changing emotions as the sketch progresses?   
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
+
+### Read / Watch for Next Class 
+
+* [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html) | [LA Times Article](https://www.latimes.com/science/sciencenow/la-sci-sn-pop-music-trends-20150505-story.html)
+* Optional — [What is consciousness?](https://www.wnycstudios.org/podcasts/radiolab/segments/91503-the-unconscious-toscanini-of-the-brain)
+* Optional — [Problems with FFT](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter3/03_05.php)
+* Optional — [Measuring the Evolution of Contemporary Western Popular Music](https://www.nature.com/articles/srep00521): Abstract and Introduction
+* [Sound Video Tutorials, Basics and Visualizations](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md#video-tutorials) OR Equivalent in p5.js book
