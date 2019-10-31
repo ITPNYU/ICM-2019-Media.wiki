@@ -6,6 +6,10 @@
 
 * DO:
    - Work in pairs. Due next week. Create a 1 minute experience of color by manipulating image or video at the pixel level.  
+   - We will view it fullscreen so...
+      - createCanvas(windowWidth, windowHeight);
+      - Position and size screen elements in relation to the canvas width and height.
+      - If your image is not big enough to fill the entire screen, select a background color for the canvas.   
    - Create a blog post documenting your work. Address / include the following:
       - 5-10 words that describe the experience.
       - 2-3 words to describe each "section" of your piece. Your piece should have at least 2 sections (beginning, end). But can have as many sections as you want.
@@ -21,7 +25,7 @@
 * Your question here
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
 
 ***
 
