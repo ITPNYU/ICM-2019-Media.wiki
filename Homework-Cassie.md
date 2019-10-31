@@ -13,6 +13,42 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
+# Week 9
+
+* RESOURCES FROM CLASS:
+   - Pixel Sorting
+      - [Pixel Sorting Intermediate](https://editor.p5js.org/cassie/sketches/zUPTy9CVB)
+      - [Pixel Sorting Advanced](https://editor.p5js.org/cassie/sketches/Azy26FqtK)
+      - [Pixel Sorting, Generative Design](https://editor.p5js.org/cassie/sketches/z27m8WNb3)
+   - Data Moshing
+      - What is it? "Datamoshing is the process of manipulating the data of media files in order to achieve visual or auditory effects when the file is decoded." 
+      - [Glitch Effects](https://www.openprocessing.org/sketch/617537/)
+      - [Base64 Data Moshing](https://www.znibbl.es/video/data-url-moshing-with-p5)
+      - [Vector Drift](https://ayearincode.tumblr.com/post/117251037716/implementing-vectordrift-in-p5js)
+   - Computational Color
+      - [Monochrome](https://editor.p5js.org/cassie/sketches/Jl6WehaJ7)
+      - [Complementary](https://editor.p5js.org/cassie/sketches/yty3MJffd)
+      - [Analogous](https://editor.p5js.org/cassie/sketches/hms0Wyms6)
+      - [Tetradic](https://editor.p5js.org/cassie/sketches/2xoyaxscP)
+      - [Linearity of Color](https://editor.p5js.org/icm4.0/sketches/odxgnNuYs)
+          - where is the `pow(2, (col/2+2))` from? it's related to [LAB](https://en.wikipedia.org/wiki/CIELAB_color_space) colors
+   - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+   - [Examples from Class](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+
+* DO:
+   - Work in pairs. Due next week. Create a 1 minute experience of color by manipulating image or video at the pixel level.  
+   - Create a blog post documenting your work. Address / include the following:
+      - 5-10 words that describe the experience.
+      - 2-3 words to describe each "section" of your piece. Your piece should have at least 2 sections (beginning, end). But can have as many sections as you want.
+      - Links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Consult resources from syllabus for inspiration. [Pixels Week 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md) | [Pixels Week 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+
+* READ AND WATCH:
+   * [Videos 17.1, 17.3, 17.4, 17.8, 17.11](https://youtu.be/Pn1g1wjxl_0?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js_sound)
+   *  Chapter 13 through Ex. 13.3 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) - [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
+   * [More sound stuff](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
+***
+
 ## Week 8
 * SKETCHES FROM CLASS:
    - [Pixels Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/01_pixels.md)
