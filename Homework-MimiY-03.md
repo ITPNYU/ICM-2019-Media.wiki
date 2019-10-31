@@ -2,6 +2,7 @@
 
 * RESOURCES FROM CLASS:
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
+   - [Examples from Class](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 
 * DO:
    - Work in pairs. Due next week. Create a 1 minute experience of color by manipulating image or video at the pixel level.  
