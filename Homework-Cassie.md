@@ -26,12 +26,24 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
       - [Base64 Data Moshing](https://www.znibbl.es/video/data-url-moshing-with-p5)
       - [Vector Drift](https://ayearincode.tumblr.com/post/117251037716/implementing-vectordrift-in-p5js)
    - Computational Color
+      - [HSB Color Swatches](https://editor.p5js.org/icm4.0/sketches/V413sE0Rn)
       - [Monochrome](https://editor.p5js.org/cassie/sketches/Jl6WehaJ7)
       - [Complementary](https://editor.p5js.org/cassie/sketches/yty3MJffd)
+        - [Complementary, with movement](https://editor.p5js.org/icm4.0/sketches/Xm4F9kwKi)
       - [Analogous](https://editor.p5js.org/cassie/sketches/hms0Wyms6)
       - [Tetradic](https://editor.p5js.org/cassie/sketches/2xoyaxscP)
       - [Linearity of Color](https://editor.p5js.org/icm4.0/sketches/odxgnNuYs)
           - where is the `pow(2, (col/2+2))` from? it's related to [LAB](https://en.wikipedia.org/wiki/CIELAB_color_space) colors
+      - [Compressing Color Spaces](https://editor.p5js.org/cassie/sketches/yMvqLPJYV)
+      - Maybe I will make a Duotone example, maybe I will not.
+   - Josef Albers
+      - [Snippet of Interaction of Color](http://www.g-e-s-t-a-l-t.org/MEDIA/PDF/Interaction-of-Color.pdf)
+      - [Three Colors As Four](https://editor.p5js.org/icm4.0/sketches/4MpL1NJtd)
+      - [Other Three Colors as Four](https://editor.p5js.org/cassie/sketches/ZxzIJwDP1)
+      - [Four Colors as Three](https://editor.p5js.org/cassie/sketches/xWtywLWPF)
+   - Photo Editing Techniques at the pixel level
+      - [Edge Detection](https://editor.p5js.org/cassie/sketches/EWjX9LYKj)
+      - [Sharpening](https://editor.p5js.org/cassie/sketches/u2wNEyqgs)
    - [Pixels Part 2: Color](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md)
    - [Examples from Class](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
 
