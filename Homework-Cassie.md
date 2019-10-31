@@ -17,6 +17,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 * RESOURCES FROM CLASS:
    - Pixel Sorting
+      - [What is pixel sorting?](http://datamoshing.com/2016/06/16/how-to-glitch-images-using-pixel-sorting/)
       - [Pixel Sorting Intermediate](https://editor.p5js.org/cassie/sketches/zUPTy9CVB)
       - [Pixel Sorting Advanced](https://editor.p5js.org/cassie/sketches/Azy26FqtK)
       - [Pixel Sorting, Generative Design](https://editor.p5js.org/cassie/sketches/z27m8WNb3)
