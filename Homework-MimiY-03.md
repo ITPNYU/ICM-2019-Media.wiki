@@ -61,8 +61,7 @@
 
 ***
 
-Week 10
-## Week 8
+## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
    - [p5.SoundFile]()
