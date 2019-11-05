@@ -113,4 +113,11 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Assignments
 
+* [Complete this worksheet](https://docs.google.com/document/d/1ZhzszfihbzFnl31CxEAEoKKDzDbR99cxraFdG8M90WI/edit?usp=sharing)
+* Create a sketch that analyzes sound and translates it into something visual. Use live or recorded audio. Use color, video, images, pixels or whatever you fancy to represent the sound. Some ideas: imagine you are visualizing music for people who cannot hear. Can your visualization be as expressive as the music itself? Or maybe you are visualizing the differences in noise pollution in different cities? What does the sound of different cities _look_ like? 
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
+
 ### Read / Watch for Next Class 
+
+
