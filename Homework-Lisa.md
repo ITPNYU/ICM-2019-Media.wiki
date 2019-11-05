@@ -110,3 +110,7 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1PIpgS-sC7U9cOc1Yb2K1P70K950Ujp8HF8pGi4X1MQE/edit?usp=sharing) | [Bell](https://freesound.org/people/InspectorJ/sounds/415510/) | [Thunder](https://freesound.org/people/Erdie/sounds/24003/)
+
+### Assignments
+
+### Read / Watch for Next Class 
