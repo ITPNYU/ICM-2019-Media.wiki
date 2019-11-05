@@ -105,7 +105,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * Optional — [Measuring the Evolution of Contemporary Western Popular Music](https://www.nature.com/articles/srep00521): Abstract and Introduction
 * [Sound Video Tutorials, Basics and Visualizations](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md#video-tutorials) OR [Equivalent in p5.js book](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md#getting-started-with-p5js-book)
 
-## Week 2 — Nov 6, 2019
+## Week 3 — Nov 6, 2019
 
 ### Class Notes
 
