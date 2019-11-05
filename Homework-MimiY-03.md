@@ -23,6 +23,7 @@
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
+   * Mingxi -- when adding value to pixel's value, any value under 1 does not work. Is there a reason behind it ?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
