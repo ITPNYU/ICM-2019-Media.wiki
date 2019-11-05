@@ -26,6 +26,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
+  * Zach Lee & Lizzy Chiappini sketch [Multi-Square](https://editor.p5js.org/etc319/sketches/dw7DJRUZM), [fullscreen](https://editor.p5js.org/etc319/full/dw7DJRUZM)
 
 ***
 
