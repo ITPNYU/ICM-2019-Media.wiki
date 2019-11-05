@@ -104,3 +104,9 @@ If you find yourself struggling, remember that you have many forms of support th
 * Optional — [Problems with FFT](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter3/03_05.php)
 * Optional — [Measuring the Evolution of Contemporary Western Popular Music](https://www.nature.com/articles/srep00521): Abstract and Introduction
 * [Sound Video Tutorials, Basics and Visualizations](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md#video-tutorials) OR [Equivalent in p5.js book](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md#getting-started-with-p5js-book)
+
+## Week 2 — Nov 6, 2019
+
+### Class Notes
+
+* [Google Slides](https://docs.google.com/presentation/d/1PIpgS-sC7U9cOc1Yb2K1P70K950Ujp8HF8pGi4X1MQE/edit?usp=sharing) | [Bell](https://freesound.org/people/InspectorJ/sounds/415510/) | [Thunder](https://freesound.org/people/Erdie/sounds/24003/)
