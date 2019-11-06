@@ -1,7 +1,3 @@
-### Responses | [Link](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing)
-
-***
-
 # Week 9
 
 * RESOURCES FROM CLASS:
@@ -86,6 +82,7 @@
    - [p5.FFT()]()
 
 * DO:
+   - Please, please, please fill out your words for each project here: [Link](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing)
    - [Complete this worksheet](https://docs.google.com/document/d/16bZHN0tu6QpCnyeTbKNn1PKriJ76pl7f5WrF8tq1-IU/edit?usp=sharing).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
    - Work in pairs. Due in 2 weeks. Create a 30-60 second sound composition. No visuals. Just sound.
