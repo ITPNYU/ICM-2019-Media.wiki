@@ -135,5 +135,6 @@ If you find yourself struggling, remember that you have many forms of support th
 * [17.6: Sound Synthesis - video tutorial](https://youtu.be/Bk8rLzzSink?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW) | [Code](https://editor.p5js.org/p5/sketches/S1xN4x1muQ)
 * [17.7: ADSR Envelope - video tutorial](https://youtu.be/wUSva_BnedA?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
 * [SoundRecorder()](http://p5js.org/reference/#/p5.SoundRecorder) | [Record and Loop](https://editor.p5js.org/icm4.0/sketches/8-VXVgaJO)
-* Optional — [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas) | 
+* Optional — [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas) 
+* Optional — [Ear training interface](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7)
 * Optional — [Framecount Drum](https://editor.p5js.org/icm4.0/sketches/jfekXn-px) | [Framecount Drum with Shifting Syncopation](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV) | [Building a Polyrhythm](https://editor.p5js.org/icm4.0/sketches/LMUYZNBNj) | [Geometry as Rhythm](https://www.youtube.com/watch?v=MwKtgDNyGYk) | [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD)
