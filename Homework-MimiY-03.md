@@ -43,6 +43,7 @@
 * Alvaro & Emily -- [Light Waves Blogpost](https://emilyzhaoblog.wordpress.com/2019/11/06/09-color-experience/), [Light Waves Code](https://editor.p5js.org/madebyemily/sketches/3gZLgeKUb), [Light Waves FullScreen](https://editor.p5js.org/madebyemily/full/3gZLgeKUb), [Wagua Pixel](https://editor.p5js.org/madebyemily/sketches/qSBp0r_mp), [Wagua Color](https://editor.p5js.org/lacouture100/sketches/6ZoBIMHG4)  
 * Mingxi & Sammy -- [code](https://editor.p5js.org/moremoreismore/sketches/8O1gk9i-i), [doc](https://wp.nyu.edu/mingximoremore/2019/11/06/icm-color/)
 * Rachel & Sheng -- [blog, password itpnyu](https://www.rachelcostas.com/icm-blog/2019/9/9/week2-byr99-fhaf6)
+[first half](https://editor.p5js.org/rcc428/present/gCWN9uQ7n) [second half](https://editor.p5js.org/rcc428/present/678Mzma0O)
 
 
 
