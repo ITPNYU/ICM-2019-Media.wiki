@@ -40,7 +40,8 @@
 * Zan & Pablo -- [Greta's Garden - Code](https://editor.p5js.org/zansiyuan199804/sketches/c-oGsCbEk
 ), [Greta's Garden - Fullscreen](https://editor.p5js.org/zansiyuan199804/full/c-oGsCbEk), [Zan's Blog](https://wp.nyu.edu/siyuan_zan/2019/11/06/assignment1-1-minute-experience-with-pixel/
 ), [Pablo's Blog](http://www.pablomahave.com/portfolio/icm)
-* Alvaro & Emily -- [Light Waves Blogpost](https://emilyzhaoblog.wordpress.com/2019/11/06/09-color-experience/), [Light Waves Code](https://editor.p5js.org/madebyemily/sketches/3gZLgeKUb), [Light Waves FullScreen](https://editor.p5js.org/madebyemily/full/3gZLgeKUb), [Wagua Color](https://editor.p5js.org/lacouture100/full/6ZoBIMHG4)  
+* Alvaro & Emily -- [Light Waves Blogpost](https://emilyzhaoblog.wordpress.com/2019/11/06/09-color-experience/), [Light Waves Code](https://editor.p5js.org/madebyemily/sketches/3gZLgeKUb), [Light Waves FullScreen](https://editor.p5js.org/madebyemily/full/3gZLgeKUb), [Wagua](https://editor.p5js.org/lacouture100/sketches/6ZoBIMHG4)  
+* Mingxi & Sammy -- [code](https://editor.p5js.org/moremoreismore/sketches/8O1gk9i-i), [doc](https://wp.nyu.edu/mingximoremore/2019/11/06/icm-color/)
 
 
 
