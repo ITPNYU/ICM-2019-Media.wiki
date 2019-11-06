@@ -86,11 +86,19 @@ Examples:
 * [Review materials on sound for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
 * Complete work on your assignment (see last week's description). Turn in with blog post.
 
-## Week 3: Sound as data
+## Week 3: Sound as media
 
-* Microphone input
-* FFT analysis
-* Pitch detection with ml5js
+* [Media: Images and sound](http://creative-coding.decontextualize.com/media/)
+* Sound synthesis
+* Programming melodies and rhythms
+
+In-class examples:
+
+* [Drum loop with framecount](https://editor.p5js.org/allison.parrish/sketches/cP-hNSC2D)
+* [Sound jump](https://editor.p5js.org/allison.parrish/sketches/WWeWzXFUD)
+* [Controlling an oscillator](https://editor.p5js.org/allison.parrish/sketches/LGfVxOUFs)
+* [Lots of random sines](https://editor.p5js.org/allison.parrish/sketches/0ATI2VqH6)
+* [Weird vowel synthesizer](https://editor.p5js.org/allison.parrish/sketches/_JUE5htRE)
 
 Inspiration:
 
@@ -103,9 +111,9 @@ Media used in class:
 
 ### Assignment
 
-TK.
+First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_sound.md).
 
-Examples:
+Due in two weeks: Make a project that sequences, synthesizes or analyzes sound. More examples:
 
 * [play and pause music](https://alpha.editor.p5js.org/projects/Sy_UotCye)
 * [sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
@@ -115,10 +123,11 @@ Examples:
 * [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
 * [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
 
-## Week 4: Sound as media
+## Week 4: Sound as data
 
-* [Media: Images and sound](http://creative-coding.decontextualize.com/media/)
-* Programming melodies and rhythms
+* Microphone input
+* FFT analysis
+* Pitch detection with ml5js
 
 ## Week 5: Text
 
