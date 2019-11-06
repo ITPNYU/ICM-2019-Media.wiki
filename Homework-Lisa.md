@@ -129,6 +129,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [What is Music by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/what_is_music)
 * [Listening and Interaction by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/listening)
 * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+* [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) — Focus on the last example: "But they sometimes behave so strangely."
 
 #### Tutorials 
 * [17.5: Adding Sound Effects - video tutorial](https://youtu.be/40Me1-yAtTc?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
