@@ -120,8 +120,8 @@ If you find yourself struggling, remember that you have many forms of support th
 
 * [Music and Computers: What is Sound?](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter1/01_01.php)
 * [Smarter Everyday: What is the fourier series](https://www.youtube.com/watch?v=ds0cmAV-Yek) — The concept explained in this video is the same concept that is used to create sound waves in FFT.  
-* [Chrome Music Labs](https://musiclab.chromeexperiments.com/Experiments)
-* Places to get free sounds: [freesound.org](https://freesound.org/) | [soundofpicture.com](https://www.soundofpicture.com/)
+* [Chrome Music Labs](https://musiclab.chromeexperiments.com/Experiments) — Some inspiration
+[freesound.org](https://freesound.org/) | [soundofpicture.com](https://www.soundofpicture.com/) — Places to get free/cheap sound 
 * [Using Soundflower to record your internal computer audio](https://www.notion.so/Record-Your-Internal-Computer-Audio-3785cdad539841b4b54505db24f6ae83)
 
 ### Assignments
