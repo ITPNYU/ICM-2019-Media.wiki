@@ -27,6 +27,7 @@
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
+   * Ben Moll -- [Pixel Protest with Stacy Yuan](https://wp.nyu.edu/benjaminmoll/pixel-protest-pixel-manipulation-project-with-stacy-yuan/), [Pixel Protest](https://editor.p5js.org/benjamin-moll/sketches/lMZKMwtBD), [Fullscreen](https://editor.p5js.org/benjamin-moll/embed/lMZKMwtBD)
 
 ***
 
