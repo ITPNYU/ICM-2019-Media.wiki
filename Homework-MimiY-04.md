@@ -35,7 +35,7 @@
 * Sydney and Emma -- [blog](https://emogrime.com/icm/pixel-pony), 
                      [sketch](https://editor.p5js.org/emogrime/sketches/1pbol5VaY), 
                      [fullscreen](https://editor.p5js.org/emogrime/full/1pbol5VaY)
-* Cy and Wen - [sketch] (https://editor.p5js.org/cyberwitch666/sketches/ykrlHI4gK), [fullscreen](https://editor.p5js.org/cyberwitch666/full/ykrlHI4gK)
+* Cy and Wen - [sketch](https://editor.p5js.org/cyberwitch666/sketches/ykrlHI4gK), [fullscreen](https://editor.p5js.org/cyberwitch666/full/ykrlHI4gK)
 
 ***
 
