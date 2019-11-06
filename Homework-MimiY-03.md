@@ -28,7 +28,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
    * Ben Moll -- [Pixel Protest with Stacy Yuan](https://wp.nyu.edu/benjaminmoll/pixel-protest-pixel-manipulation-project-with-stacy-yuan/), [Pixel Protest](https://editor.p5js.org/benjamin-moll/sketches/lMZKMwtBD), [Fullscreen](https://editor.p5js.org/benjamin-moll/embed/lMZKMwtBD)
-* Gil Sperling -- [blog post](http://www.gilsperling.com/color-manipulation/), [code ver 1](https://editor.p5js.org/gsper/sketches/c318kZ_UX),[fullscreen ver 1](https://editor.p5js.org/gsper/embed/c318kZ_UX),[code ver 2](https://editor.p5js.org/gsper/sketches/__kDF6Uze),[fullscreen ver 2](https://editor.p5js.org/gsper/embed/__kDF6Uze)
+* Gil and Sarah -- [Gil's blog post](http://www.gilsperling.com/color-manipulation/), [code ver 1](https://editor.p5js.org/gsper/sketches/c318kZ_UX),[fullscreen ver 1](https://editor.p5js.org/gsper/embed/c318kZ_UX),[code ver 2](https://editor.p5js.org/gsper/sketches/__kDF6Uze),[fullscreen ver 2](https://editor.p5js.org/gsper/embed/__kDF6Uze)
 
 ***
 
