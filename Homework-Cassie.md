@@ -121,6 +121,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
        * [Scribble Audio](http://scribble.audio/)
        * [Learning Music](https://learningmusic.ableton.com/)
        * [How Generative Music Works](https://teropa.info/loop/#/title)
+       * [Free Sound](https://freesound.org/)
    - Code:
        - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
        - [p5.SoundFile]()
