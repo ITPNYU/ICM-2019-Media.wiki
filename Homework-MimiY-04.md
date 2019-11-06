@@ -26,7 +26,7 @@
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
-  * [Lizzy Chiappini Blog](https://www.lizzy-chiappini.com/icm/multi-square) & Zach Lee sketch [Multi-Square](https://editor.p5js.org/etc319/sketches/dw7DJRUZM), [fullscreen](https://editor.p5js.org/etc319/full/dw7DJRUZM)
+  * [Lizzy Chiappini Blog](https://www.lizzy-chiappini.com/icm/multi-square) & [Zack Lee Blog](https://cuinjune.com/posts/icm/multi-square/) sketch [Multi-Square](https://editor.p5js.org/etc319/sketches/dw7DJRUZM), [fullscreen](https://editor.p5js.org/etc319/full/dw7DJRUZM)
   * Pippa & Dina -- [sketch](https://editor.p5js.org/prk247/sketches/XFeB74_hI), [fullscreen](https://editor.p5js.org/prk247/embed/XFeB74_hI)
 * Jake & Christina -- [sketch](https://editor.p5js.org/lucidprojects/sketches/IVGel83Mt), [fullscreen](https://editor.p5js.org/cdacanay/present/IVGel83Mt)
 * Lulu and Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/WMqaK0_ts), [fullscreen](https://editor.p5js.org/nkumar23/full/WMqaK0_ts)
