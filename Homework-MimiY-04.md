@@ -28,6 +28,7 @@
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
   * Lizzy Chiappini & Zach Lee sketch [Multi-Square](https://editor.p5js.org/etc319/sketches/dw7DJRUZM), [fullscreen](https://editor.p5js.org/etc319/full/dw7DJRUZM)
   * Pippa & Dina -- [sketch](https://editor.p5js.org/prk247/sketches/XFeB74_hI), [fullscreen](https://editor.p5js.org/prk247/embed/XFeB74_hI)
+* Jake & Christina -- [sketch](https://editor.p5js.org/lucidprojects/sketches/IVGel83Mt), [fullscreen](https://editor.p5js.org/cdacanay/present/IVGel83Mt)
 
 ***
 
