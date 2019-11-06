@@ -1,3 +1,7 @@
+### Responses | [Link](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing)
+
+***
+
 # Week 9
 
 * RESOURCES FROM CLASS:
