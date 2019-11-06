@@ -110,11 +110,19 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1PIpgS-sC7U9cOc1Yb2K1P70K950Ujp8HF8pGi4X1MQE/edit?usp=sharing) | [Bell](https://freesound.org/people/InspectorJ/sounds/415510/) | [Thunder](https://freesound.org/people/Erdie/sounds/24003/)
+* Class Example 1 — [Sound File Basics](https://editor.p5js.org/lisajamhoury/sketches/3as3TdFH0)
+* Class Example 2 — [Amplitude — Sound and Mic](https://editor.p5js.org/lisajamhoury/sketches/R6hAGgh_V)
+* Class Example 3 — [FFT Waveform](https://editor.p5js.org/lisajamhoury/sketches/ET9imWS7z)
+* Class Example 4 — [FFT Analyze](https://editor.p5js.org/lisajamhoury/sketches/Y0vy4iNHD) | Also see [Shiffman's video on this](https://www.youtube.com/watch?v=2O3nm0Nvbi4).
+* We ran out of time to review in class, but if you're interested, check out [ml5 Sound Classification](https://learn.ml5js.org/docs/#/reference/sound-classifier) and [ml5 Pitch Detection](https://learn.ml5js.org/docs/#/reference/pitch-detection)
 
-### Reference Links from Questions/Homework
+### Reference Links 
+
 * [Music and Computers: What is Sound?](http://sites.music.columbia.edu/cmc/MusicAndComputers/chapter1/01_01.php)
-* [Smarter Everyday: What is the fourier series](https://www.youtube.com/watch?v=ds0cmAV-Yek)
+* [Smarter Everyday: What is the fourier series](https://www.youtube.com/watch?v=ds0cmAV-Yek) — The concept explained in this video is the same concept that is used to create sound waves in FFT.  
 * [Chrome Music Labs](https://musiclab.chromeexperiments.com/Experiments)
+* Places to get free sounds: [freesound.org](https://freesound.org/) | [soundofpicture.com](https://www.soundofpicture.com/)
+* [Using Soundflower to record your internal computer audio](https://www.notion.so/Record-Your-Internal-Computer-Audio-3785cdad539841b4b54505db24f6ae83)
 
 ### Assignments
 
