@@ -22,7 +22,7 @@
    * [More sound stuff](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
 
 ### Questions | [Examples](Example-Questions)
-* Your question here
+* I can never transfer color from RGB to HSB correctly. [code for test](https://editor.p5js.org/jiaolyulu/sketches/1DEYPrT4B)
 
 #### Homework Links
   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
