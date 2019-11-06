@@ -30,6 +30,7 @@
    * Ben Moll -- [Pixel Protest with Stacy Yuan](https://wp.nyu.edu/benjaminmoll/pixel-protest-pixel-manipulation-project-with-stacy-yuan/), [Pixel Protest](https://editor.p5js.org/benjamin-moll/sketches/lMZKMwtBD), [Fullscreen](https://editor.p5js.org/benjamin-moll/embed/lMZKMwtBD)
 * Gil and Sarah -- [Gil's blog post](http://www.gilsperling.com/color-manipulation/), [code ver 1](https://editor.p5js.org/gsper/sketches/c318kZ_UX), [fullscreen ver 1](https://editor.p5js.org/gsper/embed/c318kZ_UX), [code ver 2](https://editor.p5js.org/gsper/sketches/__kDF6Uze), [fullscreen ver 2](https://editor.p5js.org/gsper/embed/__kDF6Uze)
 *Shannel and Tina -- [Celestial Life Cycle - Code](https://editor.p5js.org/falsesugar/sketches/_ux2_odH4), [Celestial Life Cycle - Fullscreen](https://editor.p5js.org/falsesugar/full/_ux2_odH4)
+* Stacy Yuan -- [Pixel Protest](https://medium.com/stacys-itp-blog/pixel-protest-ba152716deb), [Pixel Protest](https://editor.p5js.org/benjamin-moll/sketches/lMZKMwtBD), [Fullscreen](https://editor.p5js.org/benjamin-moll/embed/lMZKMwtBD)
 
 ***
 
