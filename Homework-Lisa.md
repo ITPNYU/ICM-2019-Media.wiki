@@ -146,5 +146,5 @@ If you find yourself struggling, remember that you have many forms of support th
 
 #### Optional — Scales and Rhythm 
 * Optional — [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas) 
-* Optional — [Ear training interface](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7)
-* Optional — [Framecount Drum](https://editor.p5js.org/icm4.0/sketches/jfekXn-px) | [Framecount Drum with Shifting Syncopation](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV) | [Building a Polyrhythm](https://editor.p5js.org/icm4.0/sketches/LMUYZNBNj) | [Geometry as Rhythm](https://www.youtube.com/watch?v=MwKtgDNyGYk) | [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD)
+* Optional — Generating Pitch — [Ear training interface](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) | [Random Melody](https://editor.p5js.org/icm4.0/sketches/ZKT1AJH7b) | [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe) | [noise()](https://p5js.org/reference/#/p5/noise) | [tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
+* Optional — Building Rhythms — [Framecount Drum](https://editor.p5js.org/icm4.0/sketches/jfekXn-px) | [Framecount Drum with Shifting Syncopation](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV) | [Building a Polyrhythm](https://editor.p5js.org/icm4.0/sketches/LMUYZNBNj) | [Geometry as Rhythm](https://www.youtube.com/watch?v=MwKtgDNyGYk) | [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD)
