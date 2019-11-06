@@ -141,6 +141,8 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Zimoun : Compilation Video 3.8 (2019)](https://vimeo.com/7235817)
 * [MAAT Museum - João Onofre Project](https://vimeo.com/293932242) password: maat
 * [Oscilloscope Music - (Drawing with Sound) - Smarter Every Day 224](https://www.youtube.com/watch?v=4gibcRfp4zA)
+* [Patatap](https://www.patatap.com/)
+* [Plink](http://dinahmoelabs.com/_plink/) Set a timer! Or you could play all night... 
 
 #### Optional — Scales and Rhythm 
 * Optional — [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas) 
