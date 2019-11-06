@@ -30,7 +30,7 @@
   * Pippa & Dina -- [sketch](https://editor.p5js.org/prk247/sketches/XFeB74_hI), [fullscreen](https://editor.p5js.org/prk247/embed/XFeB74_hI)
 * Jake & Christina -- [sketch](https://editor.p5js.org/lucidprojects/sketches/IVGel83Mt), [fullscreen](https://editor.p5js.org/cdacanay/present/IVGel83Mt)
 * Lulu and Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/WMqaK0_ts), [fullscreen](https://editor.p5js.org/nkumar23/full/WMqaK0_ts)
-* Na & Wei -- [blog](https://nachen.info/2019/11/05/color-pixels/),[sketch](https://editor.p5js.org/nanachen/embed/6q_xUOY9s)
+* Na & Wei -- [blog](https://nachen.info/2019/11/05/color-pixels/), [sketch](https://editor.p5js.org/nanachen/embed/6q_xUOY9s)
 * Tianjun & Beste --[sketch](https://editor.p5js.org/bestesaylar/sketches/8SZKY6Hpq)
 * Sydney and Emma -- [blog](https://emogrime.com/icm/pixel-pony), 
                      [sketch](https://editor.p5js.org/emogrime/sketches/1pbol5VaY), 
