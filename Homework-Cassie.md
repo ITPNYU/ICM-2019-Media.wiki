@@ -115,10 +115,17 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 ## Week 10
 * RESOURCES FROM CLASS:
-   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
-   - [p5.SoundFile]()
-   - [Mic Level]()
-   - [p5.FFT()]()
+   - Inspiration and Reference:
+       * [jazz.computer](http://jazz.computer/)
+       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
+       * [Scribble Audio](http://scribble.audio/)
+       * [Learning Music](https://learningmusic.ableton.com/)
+       * [How Generative Music Works](https://teropa.info/loop/#/title)
+   - Code:
+       - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
+       - [p5.SoundFile]()
+       - [Mic Level]()
+       - [p5.FFT()]()
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1rLsswuwMBwnh72GB6ZUhATh0GrgYVKSo93bsc_RE-XM/edit?usp=sharing).
