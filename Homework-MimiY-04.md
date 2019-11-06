@@ -30,6 +30,7 @@
   * Pippa & Dina -- [sketch](https://editor.p5js.org/prk247/sketches/XFeB74_hI), [fullscreen](https://editor.p5js.org/prk247/embed/XFeB74_hI)
 * Jake & Christina -- [sketch](https://editor.p5js.org/lucidprojects/sketches/IVGel83Mt), [fullscreen](https://editor.p5js.org/cdacanay/present/IVGel83Mt)
 * Lulu and Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/WMqaK0_ts), [fullscreen](https://editor.p5js.org/nkumar23/full/WMqaK0_ts)
+* Na & Wei -- [blog](https://nachen.info/2019/11/05/color-pixels/)
 
 ***
 
