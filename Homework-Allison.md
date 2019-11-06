@@ -111,7 +111,7 @@ Media used in class:
 
 ### Assignment
 
-First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_sound.md).
+First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md).
 
 Due in two weeks: Make a project that sequences, synthesizes or analyzes sound. More examples:
 
