@@ -128,6 +128,7 @@ If you find yourself struggling, remember that you have many forms of support th
 #### Read 
 * [What is Music by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/what_is_music)
 * [Listening and Interaction by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/listening)
+* [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
 
 #### Tutorials 
 * [17.5: Adding Sound Effects - video tutorial](https://youtu.be/40Me1-yAtTc?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
