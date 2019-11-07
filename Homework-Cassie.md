@@ -126,6 +126,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    - Code:
        - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
        - [Granular Synthesis](https://editor.p5js.org/cassie/sketches/TFX7S1UOS)
+       - [Making Patterns](https://editor.p5js.org/cassie/sketches/L_ZBnqCwG)
        - [p5.SoundFile]()
        - [Mic Level]()
        - [p5.FFT()]()
