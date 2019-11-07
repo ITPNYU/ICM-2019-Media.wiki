@@ -122,6 +122,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
        * [Learning Music](https://learningmusic.ableton.com/)
        * [How Generative Music Works](https://teropa.info/loop/#/title)
        * [Free Sound](https://freesound.org/)
+       * [Audacity](https://www.audacityteam.org/)
        * [A large amount of vintage drum machine samples](https://drive.google.com/file/d/1er84-adD1WyZx8V2WJh_adI1TXnGk7W1/view?usp=sharing)
    - Code:
        - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
