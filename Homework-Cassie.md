@@ -129,7 +129,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
        - [Making Patterns](https://editor.p5js.org/cassie/sketches/L_ZBnqCwG)
        - [p5.SoundFile]()
        - [Mic Level]()
-       - [p5.FFT()]()
+       - [p5.FFT()](https://editor.p5js.org/cassie/sketches/69ePDiEP3)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1rLsswuwMBwnh72GB6ZUhATh0GrgYVKSo93bsc_RE-XM/edit?usp=sharing).
