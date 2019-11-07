@@ -6,7 +6,7 @@
    - [Interactive p5.Oscillator()](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
 
 * DO:
-   - Fill out your words for each project here: [Link](https://docs.google.com/spreadsheets/d/1O-___AWWF4ik5FmBwu7fw3psj71H1ldFTLycCkxY4kw/edit?usp=sharing)
+   - Fill out your words for each other's pixel projects here: [Link](https://docs.google.com/spreadsheets/d/1O-___AWWF4ik5FmBwu7fw3psj71H1ldFTLycCkxY4kw/edit?usp=sharing)
    - [Complete this worksheet](https://drive.google.com/open?id=1JV_z04P6suGLPolgSb1tmNM0V3qpfuwoJhzvLUglsV0).
    - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
    - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
