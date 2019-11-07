@@ -132,12 +132,23 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
        - [p5.SoundFile]()
        - [Mic Level]()
        - [p5.FFT()](https://editor.p5js.org/cassie/sketches/69ePDiEP3)
+           - [Fourier Transform, Explained](https://jackschaedler.github.io/circles-sines-signals/dft_introduction.html)
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1rLsswuwMBwnh72GB6ZUhATh0GrgYVKSo93bsc_RE-XM/edit?usp=sharing).
-   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. May you make two instruments and you perform them together! You will need to play/perform/etc. your sketch. 
+   - Complete the "Beats" and "Notes and Scales" sections in [Learning Music](https://learningmusic.ableton.com/). 
+   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. Maybe you make two instruments and you perform them together! You will need to play/perform/etc. your sketch. 
       - Prepare 5-10 words to describe the piece. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+  - Pair Assignments:
+      - Patrick and Douglas
+      - Aditya and Erkin
+      - Vanessa and Sam
+      - Cy and Neta
+      - Will and Ruixuan
+      - Ashwita and Helen
+      - Lanni and Fernando
+      - Jan and Name (Atchareeya)
 
 * EXTRA RESOURCES:
    * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
