@@ -131,7 +131,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 * DO:
    - [Complete this worksheet](https://docs.google.com/document/d/1rLsswuwMBwnh72GB6ZUhATh0GrgYVKSo93bsc_RE-XM/edit?usp=sharing).
-   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound. You can include visual elements, such as an interface for your instrument. May you make two instruments and you perform them together! You will need to play/perform/etc. your sketch. 
+   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. May you make two instruments and you perform them together! You will need to play/perform/etc. your sketch. 
       - Prepare 5-10 words to describe the piece. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
