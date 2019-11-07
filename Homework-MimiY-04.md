@@ -1,3 +1,33 @@
+## Week 10
+* RESOURCES FROM CLASS:
+   - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
+   - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
+   - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
+   - [Interactive p5.Oscillator()](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
+
+* DO:
+   - Fill out your words for each project here: [Link](https://docs.google.com/spreadsheets/d/1O-___AWWF4ik5FmBwu7fw3psj71H1ldFTLycCkxY4kw/edit?usp=sharing)
+   - [Complete this worksheet](https://drive.google.com/open?id=1JV_z04P6suGLPolgSb1tmNM0V3qpfuwoJhzvLUglsV0).
+   - [Train your ears](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) - Follow the directions at the top of the sketch. Save an image of your best attempt and post it to the worksheet.
+   - Work in pairs. Due in 2 weeks. Create a 30-60s sound composition. No visuals. Just sound.
+      - Prepare 5-10 words to describe the piece. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+* READ AND WATCH:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+      * Is the project successful? Will it ever be successful?
+      * Did you learn anything surprising about music through the data analysis?
+   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
+
+### Questions | [Examples](Example-Questions)
+* Your question here
+
+***
+
 # Week 9
 
 * RESOURCES FROM CLASS:
