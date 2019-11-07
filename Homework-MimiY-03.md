@@ -4,6 +4,10 @@
    - [p5.SoundFile](https://editor.p5js.org/icm4.0/sketches/8WJe40eTh)
    - [Mic p5.FFT()](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
    - [Interactive p5.Oscillator()](https://editor.p5js.org/icm4.0/sketches/cc1d9pqXA)
+   - [Do-A-Deer](https://www.youtube.com/watch?v=drnBMAEA3AM)
+   - [Space Odyssey 2001](https://www.youtube.com/watch?v=e-QFj59PON4)
+   - [Star Wars](https://www.youtube.com/watch?v=_D0ZQPqeJkk)
+   - [O mio caro babbino](https://www.youtube.com/watch?v=RxZSP1Dc78Q&feature=youtu.be&t=50)
 
 * DO:
    - Fill out your words for each pixel project here: [Link](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing)
