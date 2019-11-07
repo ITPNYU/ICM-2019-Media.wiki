@@ -138,7 +138,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
       - Prepare 5-10 words to describe the piece. 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
-* READ AND WATCH:
+* EXTRA RESOURCES:
    * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
       * Is the project successful?
       * Did you learn anything surprising about music through the data analysis?
