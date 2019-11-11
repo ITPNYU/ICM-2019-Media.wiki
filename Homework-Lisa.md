@@ -134,6 +134,7 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Read / Watch for Next Class 
 
 #### Read 
+* We will discuss the Yotam Mann readings in class this week. Please make sure you've read them :) They are short :) 
 * [What is Music by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/what_is_music)
 * [Listening and Interaction by Yotam Mann](https://tambien.github.io/InteractiveMusic/module/listening)
 * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
