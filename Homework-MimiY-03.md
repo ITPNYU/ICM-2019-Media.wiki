@@ -121,7 +121,6 @@
 
 * READ AND WATCH:
    - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
-   - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
