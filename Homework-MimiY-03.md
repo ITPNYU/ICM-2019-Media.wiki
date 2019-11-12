@@ -132,7 +132,7 @@
    - Random Ideas
       - Record bits of spoken word and loop them to create music.
       - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
-      - Try implementing a different scale with different pitch ratios. [Scales](https://en.wikipedia.org/wiki/Scale_(music))
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
       - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
 
 * READ AND WATCH:
