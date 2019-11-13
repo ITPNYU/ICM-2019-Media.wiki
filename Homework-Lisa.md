@@ -168,6 +168,7 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Reference Links 
 
 * [Controlling Frequency and Pitch](https://teropa.info/blog/2016/08/10/frequency-and-pitch.html)
+* Other references from class are in Google Slides
 
 ### Assignments
 
