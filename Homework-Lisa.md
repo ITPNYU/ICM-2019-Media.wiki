@@ -157,3 +157,25 @@ If you find yourself struggling, remember that you have many forms of support th
 * Optional — [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas) 
 * Optional — Generating Pitch — [Ear training interface](https://editor.p5js.org/icm4.0/sketches/ugARgFTL7) | [Random Melody](https://editor.p5js.org/icm4.0/sketches/ZKT1AJH7b) | [Diatonic Melody](https://editor.p5js.org/icm4.0/sketches/mpq_6qLVe) | [noise()](https://p5js.org/reference/#/p5/noise) | [tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w)
 * Optional — Building Rhythms — [Framecount Drum](https://editor.p5js.org/icm4.0/sketches/jfekXn-px) | [Framecount Drum with Shifting Syncopation](https://editor.p5js.org/icm4.0/sketches/elIT5rHVV) | [Building a Polyrhythm](https://editor.p5js.org/icm4.0/sketches/LMUYZNBNj) | [Geometry as Rhythm](https://www.youtube.com/watch?v=MwKtgDNyGYk) | [Geometry as Rhythm](https://editor.p5js.org/icm4.0/sketches/uryD8XmJD)
+
+## Week 4 — Nov 13, 2019
+
+### Class Notes
+
+* [Google Slides](https://docs.google.com/presentation/d/1NTceWbxWlOUz-T2C2fwTV8wLEJE7HzstRiEJFVGJl3E/edit?usp=sharing) 
+
+### Reference Links 
+
+### Assignments
+
+* [No worksheet this week!](https://giphy.com/explore/party-time) 
+* Work in pairs. Create a new musical composition. Make it interactive! (Or Don't...) You can use oscillators, audio samples, the microphone, silence, videos, pictures, pixels!, colors, the mouse, your body, anything else that inspires you. The possibilities are endless!  
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
+
+### Read / Watch for Next Class 
+
+* [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+* [Text and Type by Allison Parrish](https://creative-coding.decontextualize.com/text-and-type/)
+* [Introduction to RiTaJS by Allison Parrish](https://creative-coding.decontextualize.com/intro-to-ritajs/)
+* Tutorials, Code and Going Further from [Week 5 Text Syllabus](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
