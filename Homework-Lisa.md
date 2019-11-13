@@ -163,8 +163,11 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/1NTceWbxWlOUz-T2C2fwTV8wLEJE7HzstRiEJFVGJl3E/edit?usp=sharing) 
+* Class Example 1 — [Oscillators with Posenet](https://editor.p5js.org/lisajamhoury/sketches/Ic3EK24dQ)
 
 ### Reference Links 
+
+* [Controlling Frequency and Pitch](https://teropa.info/blog/2016/08/10/frequency-and-pitch.html)
 
 ### Assignments
 
