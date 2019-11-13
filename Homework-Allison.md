@@ -125,9 +125,18 @@ Due in two weeks: Make a project that sequences, synthesizes or analyzes sound. 
 
 ## Week 4: Sound as data
 
-* Microphone input
-* FFT analysis
-* Pitch detection with ml5js
+Allison's notes:
+
+* [Synthesizing and analyzing sound](https://creative-coding.decontextualize.com/synthesizing-analyzing-sound/)
+
+Other resources:
+
+* [Pitch detection with ml5](https://learn.ml5js.org/docs/#/reference/pitch-detection)
+* [Jason Sigal's Visualizing Music with p5.js workshop notes](https://therewasaguy.github.io/p5-music-viz/) (many cool examples)
+
+### Assignment
+
+Continue work on sound sketch (see previous week for brief), due next week. Also, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md) on strings and text.
 
 ## Week 5: Text
 
