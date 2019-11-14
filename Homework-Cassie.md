@@ -187,8 +187,8 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
      - Sequencer
      - ml5.js and machine learning
      - analyze an image
-
    - Listening Examples
+      * [J Dilla - Waves](https://www.youtube.com/watch?v=O5azBmHDQvY)
       * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
       * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
       * [Boogie Wonderland by Earth, Wind and Fire](https://www.youtube.com/watch?v=god7hAPv8f0)
