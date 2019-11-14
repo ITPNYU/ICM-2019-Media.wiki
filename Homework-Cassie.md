@@ -173,12 +173,21 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
      - [Reverb](https://editor.p5js.org/cassie/sketches/tWd8oIDgZ)
      - [Distortion](https://editor.p5js.org/cassie/sketches/BiOzrHdCQ)
    - [SoundRecorder() and Looper](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
+   - [Random Sequencer](https://editor.p5js.org/cassie/sketches/H75F64z2f)
+   - [Polyrhythms and Phasing](https://editor.p5js.org/cassie/sketches/4mUb3aljC)
+     - [Reference about Syncopation](https://www.ethanhein.com/wp/2015/syncopation/)
+   - Interaction Ideas
+     - Buttons, Sliders, 2D sliders (like mouse position)
+     - Scrolling - [jazz.computer](http://jazz.computer/)
+     - Gestures, replaying gestures - [Brian Eno - Troupe](https://www.youtube.com/watch?v=HI1raqxrUdk)
+        - [Troupe-like in p5.js](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl)
+     - Non-Western - [Sufi Plugins](http://www.beyond-digital.org/sufiplugins/)
+     - Record and playback - [Singing fingers](https://www.youtube.com/watch?v=SIypkNb4AXw)
+     - Keyboard
+     - Sequencer
+     - ml5.js and machine learning
+     - analyze an image
 
-   - [Sound Sample and Pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
-   - [Melodies with Noisy Steps and Random Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
-   - [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
-   - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
-   - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
    - Listening Examples
       * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
       * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
