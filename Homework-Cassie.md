@@ -166,12 +166,19 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
+   - [Melodies and Harmonies](https://editor.p5js.org/cassie/sketches/l3WtJG7C_)
+   - Effects
+     - [Filters](https://editor.p5js.org/cassie/sketches/g4TH5QBlj)
+     - [Delay](https://editor.p5js.org/cassie/sketches/T-7V-Emt6)
+     - [Reverb](https://editor.p5js.org/cassie/sketches/tWd8oIDgZ)
+     - [Distortion](https://editor.p5js.org/cassie/sketches/BiOzrHdCQ)
+   - [SoundRecorder() and Looper](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
+
    - [Sound Sample and Pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
    - [Melodies with Noisy Steps and Random Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
    - [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
    - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
    - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
-   - [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
    - Listening Examples
       * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
       * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
