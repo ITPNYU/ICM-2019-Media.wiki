@@ -1,9 +1,9 @@
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-   - [Sound sample and pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
-   - [Melodies with Steps and Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
-   - [Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+   - [Sound Sample and Pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+   - [Melodies with Noisy Steps and Random Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+   - [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
    - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
    - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
    - [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
