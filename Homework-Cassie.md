@@ -13,6 +13,56 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
+
+
+## Week 10
+* RESOURCES FROM CLASS:
+   - Inspiration and Reference:
+       * [jazz.computer](http://jazz.computer/)
+       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
+       * [Scribble Audio](http://scribble.audio/)
+       * [Learning Music](https://learningmusic.ableton.com/)
+       * [How Generative Music Works](https://teropa.info/loop/#/title)
+       * [Free Sound](https://freesound.org/)
+       * [Audacity](https://www.audacityteam.org/)
+       * [A large amount of vintage drum machine samples](https://drive.google.com/file/d/1er84-adD1WyZx8V2WJh_adI1TXnGk7W1/view?usp=sharing)
+   - Code:
+       - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
+       - [Granular Synthesis](https://editor.p5js.org/cassie/sketches/TFX7S1UOS)
+       - [Making Patterns](https://editor.p5js.org/cassie/sketches/L_ZBnqCwG)
+           - How do you figure out how to change the rate of the sample to sound "musical"? [Look at how tuning works](https://pages.mtu.edu/~suits/scales.html), and also the [overtone series for why tuning works](https://pages.mtu.edu/~suits/overtone.html). 
+       - [p5.SoundFile]()
+       - [Mic Level]()
+       - [p5.FFT()](https://editor.p5js.org/cassie/sketches/69ePDiEP3)
+           - [Fourier Transform, Explained](https://jackschaedler.github.io/circles-sines-signals/dft_introduction.html)
+
+* DO:
+   - [Complete this worksheet](https://docs.google.com/document/d/1rLsswuwMBwnh72GB6ZUhATh0GrgYVKSo93bsc_RE-XM/edit?usp=sharing) for extra practice.
+   - Complete the "Beats" and "Notes and Scales" sections in [Learning Music](https://learningmusic.ableton.com/). 
+   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. Maybe you make two instruments and you perform them together! You will need to play/perform/etc. your sketch. 
+      - Prepare 5-10 words to describe the piece. 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+  - Pair Assignments:
+      - Patrick and Douglas
+      - Aditya and Erkin
+      - Vanessa and Sam
+      - Cy and Neta
+      - Will and Ruixuan
+      - Ashwita and Helen
+      - Lanni and Fernando
+      - Jan and Name (Atchareeya)
+
+* EXTRA RESOURCES:
+   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
+      * Is the project successful?
+      * Did you learn anything surprising about music through the data analysis?
+   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
+   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
+   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
+   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+
+***
+
 # Week 9
 
 * RESOURCES FROM CLASS:
@@ -113,34 +163,25 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 ***
 
-## Week 10
+## Week 11
 * RESOURCES FROM CLASS:
-   - Inspiration and Reference:
-       * [jazz.computer](http://jazz.computer/)
-       * [Chrome Music Experiments](https://musiclab.chromeexperiments.com/)
-       * [Scribble Audio](http://scribble.audio/)
-       * [Learning Music](https://learningmusic.ableton.com/)
-       * [How Generative Music Works](https://teropa.info/loop/#/title)
-       * [Free Sound](https://freesound.org/)
-       * [Audacity](https://www.audacityteam.org/)
-       * [A large amount of vintage drum machine samples](https://drive.google.com/file/d/1er84-adD1WyZx8V2WJh_adI1TXnGk7W1/view?usp=sharing)
-   - Code:
-       - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
-       - [Granular Synthesis](https://editor.p5js.org/cassie/sketches/TFX7S1UOS)
-       - [Making Patterns](https://editor.p5js.org/cassie/sketches/L_ZBnqCwG)
-           - How do you figure out how to change the rate of the sample to sound "musical"? [Look at how tuning works](https://pages.mtu.edu/~suits/scales.html), and also the [overtone series for why tuning works](https://pages.mtu.edu/~suits/overtone.html). 
-       - [p5.SoundFile]()
-       - [Mic Level]()
-       - [p5.FFT()](https://editor.p5js.org/cassie/sketches/69ePDiEP3)
-           - [Fourier Transform, Explained](https://jackschaedler.github.io/circles-sines-signals/dft_introduction.html)
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
+   - [Sound Sample and Pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+   - [Melodies with Noisy Steps and Random Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+   - [Random Diatonic Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+   - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+   - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+   - [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+   - Listening Examples
+      * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
+      * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
+      * [Boogie Wonderland by Earth, Wind and Fire](https://www.youtube.com/watch?v=god7hAPv8f0)
 
 * DO:
-   - [Complete this worksheet](https://docs.google.com/document/d/1rLsswuwMBwnh72GB6ZUhATh0GrgYVKSo93bsc_RE-XM/edit?usp=sharing) for extra practice.
-   - Complete the "Beats" and "Notes and Scales" sections in [Learning Music](https://learningmusic.ableton.com/). 
-   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. Maybe you make two instruments and you perform them together! You will need to play/perform/etc. your sketch. 
-      - Prepare 5-10 words to describe the piece. 
+   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. Maybe you make two instruments and you perform them together! You will need to play/perform/etc. your sketch.
+      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. [Enter them here.](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing) 
       - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-  - Pair Assignments:
+   - Pair Assignments:
       - Patrick and Douglas
       - Aditya and Erkin
       - Vanessa and Sam
@@ -149,12 +190,11 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
       - Ashwita and Helen
       - Lanni and Fernando
       - Jan and Name (Atchareeya)
+   - Random Ideas
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
 
-* EXTRA RESOURCES:
-   * [The Science of Pop Music](https://www.dailymotion.com/video/x6fsdpg) | [Transcript](https://subsaga.com/bbc/documentaries/music/2017/the-secret-science-of-pop.html)
-      * Is the project successful?
-      * Did you learn anything surprising about music through the data analysis?
-   * [Solfege Tutorial](https://www.jonbjorkmusic.com/tutorials) | [Video](https://www.youtube.com/watch?v=mEopSLv5oas)
-   * [Signing, Singing, Speaking: How Language Evolved](https://www.npr.org/templates/story/story.php?storyId=129155123)
-   * [Why repeating words sound like music to your brain](https://www.theverge.com/2018/6/8/17443170/repeating-words-sound-to-song-auditory-illusion) - Focus on the last example: "But they sometimes behave so strangely."
-   * Introduction to the noise() function: [Tutorial](https://www.youtube.com/watch?v=Qf4dIN99e2w) | [Reference](https://p5js.org/reference/#/p5/noise)
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
