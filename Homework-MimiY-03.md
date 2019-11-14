@@ -1,3 +1,38 @@
+## Week 11
+* RESOURCES FROM CLASS:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
+   - [Sound sample and pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
+   - [Melodies with Steps and Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
+   - [Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
+   - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
+   - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
+   - [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+   - Listening Examples
+      * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
+      * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
+      * [Boogie Wonderland by Earth, Wind and Fire](https://www.youtube.com/watch?v=god7hAPv8f0)
+
+* DO:
+   - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound.
+      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. [Enter them here.](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing) 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Random Ideas
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
+
+### Questions | [Examples](Example-Questions)
+* Your question here
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
+
+***
+
 ## Week 10
 * RESOURCES FROM CLASS:
    - [Sound Part 1](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/03_sound.md)
@@ -110,36 +145,5 @@
 
 ***
 
-## Week 11
-* RESOURCES FROM CLASS:
-   - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-   - [Sound sample and pitch](https://editor.p5js.org/icm4.0/sketches/mwnxfxQe5w)
-   - [Melodies with Steps and Leaps](https://editor.p5js.org/icm4.0/sketches/n8dJlFNOB)
-   - [Chords](https://editor.p5js.org/icm4.0/sketches/NArBLGfRM)
-   - [Modulo Drum](https://editor.p5js.org/icm4.0/sketches/FzyRXOvyy)
-   - [Loopy Drum](https://editor.p5js.org/icm4.0/sketches/_ZHgs0L2V)
-   - [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
-   - Listening Examples
-      * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
-      * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
-      * [Boogie Wonderland by Earth, Wind and Fire](https://www.youtube.com/watch?v=god7hAPv8f0)
 
-* DO:
-   - Work in pairs. Due next week. Create a 30-60s sound composition. No visuals. Just sound.
-      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. [Enter them here.](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing) 
-      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Random Ideas
-      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
-      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
-      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
-      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
-
-* READ AND WATCH:
-   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
-
-### Questions | [Examples](Example-Questions)
-* Your question here
-
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
 
