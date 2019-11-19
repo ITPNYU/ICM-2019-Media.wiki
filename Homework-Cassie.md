@@ -14,6 +14,59 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
 
+## Week 11
+* RESOURCES FROM CLASS:
+   - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
+   - [Melodies and Harmonies](https://editor.p5js.org/cassie/sketches/l3WtJG7C_)
+   - Effects
+     - [Filters](https://editor.p5js.org/cassie/sketches/g4TH5QBlj)
+     - [Delay](https://editor.p5js.org/cassie/sketches/T-7V-Emt6)
+     - [Reverb](https://editor.p5js.org/cassie/sketches/tWd8oIDgZ)
+     - [Distortion](https://editor.p5js.org/cassie/sketches/BiOzrHdCQ)
+   - [SoundRecorder() and Looper](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
+   - [Random Sequencer](https://editor.p5js.org/cassie/sketches/H75F64z2f)
+   - [Polyrhythms and Phasing](https://editor.p5js.org/cassie/sketches/4mUb3aljC)
+     - [Reference about Syncopation](https://www.ethanhein.com/wp/2015/syncopation/)
+   - Interaction Ideas
+     - Buttons, Sliders, 2D sliders (like mouse position)
+     - Scrolling - [jazz.computer](http://jazz.computer/)
+     - Gestures, replaying gestures - [Brian Eno - Troupe](https://www.youtube.com/watch?v=HI1raqxrUdk)
+        - [Troupe-like in p5.js](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl)
+     - Non-Western - [Sufi Plugins](http://www.beyond-digital.org/sufiplugins/)
+     - Record and playback - [Singing fingers](https://www.youtube.com/watch?v=SIypkNb4AXw)
+     - Keyboard
+     - Sequencer
+     - ml5.js and machine learning
+     - analyze an image
+   - Listening Examples
+      * [J Dilla - Waves](https://www.youtube.com/watch?v=O5azBmHDQvY)
+      * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
+      * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
+      * [Boogie Wonderland by Earth, Wind and Fire](https://www.youtube.com/watch?v=god7hAPv8f0)
+
+* DO:
+   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. Maybe you make two instruments and you perform them together! You will need to play/perform/etc. your sketch.
+      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. [Enter them here.](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing) 
+      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+   - Pair Assignments:
+      - Patrick and Douglas
+      - Aditya and Erkin
+      - Vanessa and Sam
+      - Cy and Neta
+      - Will and Ruixuan
+      - Ashwita and Helen
+      - Lanni and Fernando
+      - Jan and Name (Atchareeya)
+   - Random Ideas
+      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
+      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
+      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
+      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
+
+* READ AND WATCH:
+   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
+
+***
 
 ## Week 10
 * RESOURCES FROM CLASS:
@@ -31,8 +84,8 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
        - [Granular Synthesis](https://editor.p5js.org/cassie/sketches/TFX7S1UOS)
        - [Making Patterns](https://editor.p5js.org/cassie/sketches/L_ZBnqCwG)
            - How do you figure out how to change the rate of the sample to sound "musical"? [Look at how tuning works](https://pages.mtu.edu/~suits/scales.html), and also the [overtone series for why tuning works](https://pages.mtu.edu/~suits/overtone.html). 
-       - [p5.SoundFile]()
-       - [Mic Level]()
+       - [p5.SoundFile](https://editor.p5js.org/cassie/sketches/a-BVtB2dQ)
+       - [Mic Input](https://editor.p5js.org/icm4.0/sketches/Xs5E9gPoG)
        - [p5.FFT()](https://editor.p5js.org/cassie/sketches/69ePDiEP3)
            - [Fourier Transform, Explained](https://jackschaedler.github.io/circles-sines-signals/dft_introduction.html)
 
@@ -160,57 +213,3 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Make your pictures beautiful with a touch of deep learning magic](https://towardsdatascience.com/make-your-pictures-beautiful-with-a-touch-of-machine-learning-magic-31672daa3032) v. [The Mona Lisa](https://en.wikipedia.org/wiki/Mona_Lisa)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
-
-***
-
-## Week 11
-* RESOURCES FROM CLASS:
-   - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
-   - [Melodies and Harmonies](https://editor.p5js.org/cassie/sketches/l3WtJG7C_)
-   - Effects
-     - [Filters](https://editor.p5js.org/cassie/sketches/g4TH5QBlj)
-     - [Delay](https://editor.p5js.org/cassie/sketches/T-7V-Emt6)
-     - [Reverb](https://editor.p5js.org/cassie/sketches/tWd8oIDgZ)
-     - [Distortion](https://editor.p5js.org/cassie/sketches/BiOzrHdCQ)
-   - [SoundRecorder() and Looper](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
-   - [Random Sequencer](https://editor.p5js.org/cassie/sketches/H75F64z2f)
-   - [Polyrhythms and Phasing](https://editor.p5js.org/cassie/sketches/4mUb3aljC)
-     - [Reference about Syncopation](https://www.ethanhein.com/wp/2015/syncopation/)
-   - Interaction Ideas
-     - Buttons, Sliders, 2D sliders (like mouse position)
-     - Scrolling - [jazz.computer](http://jazz.computer/)
-     - Gestures, replaying gestures - [Brian Eno - Troupe](https://www.youtube.com/watch?v=HI1raqxrUdk)
-        - [Troupe-like in p5.js](https://editor.p5js.org/cassie/sketches/YZHxZ9ffl)
-     - Non-Western - [Sufi Plugins](http://www.beyond-digital.org/sufiplugins/)
-     - Record and playback - [Singing fingers](https://www.youtube.com/watch?v=SIypkNb4AXw)
-     - Keyboard
-     - Sequencer
-     - ml5.js and machine learning
-     - analyze an image
-   - Listening Examples
-      * [J Dilla - Waves](https://www.youtube.com/watch?v=O5azBmHDQvY)
-      * [Drumming by Steve Reich](https://www.youtube.com/watch?v=doJk4yPwJDk)
-      * [Peaux from Pleiades by Iannis Xenakis](https://www.youtube.com/watch?v=dqtFGaHcWRk&t=1920s)
-      * [Boogie Wonderland by Earth, Wind and Fire](https://www.youtube.com/watch?v=god7hAPv8f0)
-
-* DO:
-   - Work in pairs. Due in 2 weeks. Create a 30-60 second sound experience. It could be a instrument, an interactive musical sketch, a composition, and so on, but the focus should be the sound, and it should be sound that you have created or processed. You can include visual elements, such as an interface for your instrument. Maybe you make two instruments and you perform them together! You will need to play/perform/etc. your sketch.
-      - Prepare 5-10 words to describe the piece. Listen to what you've made. Adjust your words. [Enter them here.](https://docs.google.com/spreadsheets/d/1YywFx-Cg5IMqQGa7dMIBne1gXA8f7rvrL1YLPFdgOQ4/edit?usp=sharing) 
-      - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-   - Pair Assignments:
-      - Patrick and Douglas
-      - Aditya and Erkin
-      - Vanessa and Sam
-      - Cy and Neta
-      - Will and Ruixuan
-      - Ashwita and Helen
-      - Lanni and Fernando
-      - Jan and Name (Atchareeya)
-   - Random Ideas
-      - Record bits of spoken word and loop them to create music. See [SoundRecorder() Looper](https://editor.p5js.org/icm4.0/sketches/FSIOKFpR4)
-      - Use sound samples and manipulate their playback rate() to control pitch instead of the oscillator.
-      - Try implementing a different scale with different pitch ratios: [More about scales.](https://en.wikipedia.org/wiki/Scale_(music))
-      - Play with Timbre and make use of [p5 Sound's post-processing features](https://p5js.org/reference/#/libraries/p5.sound): Delay, Filter, Reverb, Convolver etc.    
-
-* READ AND WATCH:
-   - [3 Tutorial Videos for Text Manipulation](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#tutorials)
