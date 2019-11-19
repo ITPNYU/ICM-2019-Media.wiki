@@ -25,6 +25,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
      - [Distortion](https://editor.p5js.org/cassie/sketches/BiOzrHdCQ)
    - [SoundRecorder() and Looper](https://editor.p5js.org/cassie/sketches/sPljTnaPI)
    - [Random Sequencer](https://editor.p5js.org/cassie/sketches/H75F64z2f)
+        - [Random Sequencer from class](https://editor.p5js.org/cassie/sketches/7inS4oiis)
    - [Polyrhythms and Phasing](https://editor.p5js.org/cassie/sketches/4mUb3aljC)
      - [Reference about Syncopation](https://www.ethanhein.com/wp/2015/syncopation/)
    - Interaction Ideas
