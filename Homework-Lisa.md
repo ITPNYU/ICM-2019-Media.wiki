@@ -175,6 +175,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [No worksheet this week!](https://giphy.com/explore/party-time) 
 * Work in pairs. Create a new musical composition. Make it interactive! (Or Don't...) You can use oscillators, audio samples, the microphone, silence, videos, pictures, pixels!, colors, the mouse, your body, anything else that inspires you. The possibilities are endless!  
 * Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Even though you're working in pairs, *everyone* must turn in a blog post. Copy and paste to each partner's blog is fine. 
 * Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
 
 ### Read / Watch for Next Class 
