@@ -146,5 +146,17 @@
 
 ***
 
+## Week 12
+* RESOURCES FROM CLASS:
+   - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
+   - [A string, character by character.]()
+   - [loadStrings() and processing text]()
+   - [word count]()   
 
+* READ AND WATCH:
+   - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+   - [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+
+### Questions | [Examples](Example-Questions)
+* Your question here
 
