@@ -163,7 +163,7 @@
       * [Complete Spreadsheet - 1 column per project.](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)
 
 * DO:
-   - [Complete this Worksheet](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
+   - [Complete this Worksheet]
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
 ### Questions | [Examples](Example-Questions)
