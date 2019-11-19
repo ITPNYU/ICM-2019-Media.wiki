@@ -214,3 +214,25 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Make your pictures beautiful with a touch of deep learning magic](https://towardsdatascience.com/make-your-pictures-beautiful-with-a-touch-of-machine-learning-magic-31672daa3032) v. [The Mona Lisa](https://en.wikipedia.org/wiki/Mona_Lisa)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
+
+***
+
+## Week 12
+* RESOURCES FROM CLASS:
+   - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
+   - [A string, character by character.]()
+   - [loadStrings() and processing text]()
+   - [word count]()   
+
+* READ AND WATCH:
+   - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+   - [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - Option 1: Discuss Data
+      * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
+      * [Complete the Thought Experiment on the Worksheet - Q3]
+   - Option 2: Discuss Final Project Ideas
+      * [Complete Spreadsheet - 1 column per project.](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)
+
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
+   - Write a final project proposal on your blog. Gather questions, code samples and source material (images, sounds, colors, text).
