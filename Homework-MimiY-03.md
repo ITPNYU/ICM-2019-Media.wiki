@@ -157,6 +157,9 @@
    - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
    - [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
 
+* DO:
+   - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project.
+
 ### Questions | [Examples](Example-Questions)
 * Your question here
 
