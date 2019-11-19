@@ -156,8 +156,12 @@
 * READ AND WATCH:
    - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
    - [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - Option 1: Discuss Data
+      * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
+      * [Complete the Thought Experiment on the Worksheet - Q3]
 
 * DO:
+   - [Complete this Worksheet]
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project.
 
 ### Questions | [Examples](Example-Questions)
