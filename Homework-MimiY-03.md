@@ -36,6 +36,7 @@
 * Gil and Sheng -- [yo digits](https://editor.p5js.org/gsper/sketches/XhVBJ21FR)
 * Stacy and Shannel -- [untitled](https://editor.p5js.org/stacyy83/sketches/Dkoo3b6UO), [Stacy's Blog](https://medium.com/stacys-itp-blog/week11-audio-presentation-df985c6d5eaa)
 * Lu Lyu and Tina -- [rain drops](https://editor.p5js.org/falsesugar/sketches/UqJUupWZA)
+* Alvaro and Rachel -- [DenseInsect](https://editor.p5js.org/lacouture100/sketches/f-UH7DpKk), [Alvaro's Blog](http://alvarolacouture.com/nyu-itp/icm-sound/)
 ***
 
 ## Week 10
