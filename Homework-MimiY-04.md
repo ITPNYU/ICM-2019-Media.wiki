@@ -33,9 +33,7 @@
 * Na, Jake -- [sketch](https://editor.p5js.org/lucidprojects/sketches/g0ms-IWga)
 * Beste, Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/JOK1Uyl-6)
 * Wei,Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/jDpLpDAVw),[blog](https://wp.nyu.edu/weikang/icm-week11-ml5-audio-wei-nikhil/)
-* Cy, Lizzy -- [Calls ](https://editor.p5js.org/etc319/sketches/iQ1DdwTRi), [Fullscreen](https://editor.p5js.org/etc319/full/iQ1DdwTRi)
-* Wen, Chirstina -- [sketch](https://editor.p5js.org/cdacanay/sketches/lFPK2Uik_), [full screen](https://editor.p5js.org/wenchen1114/embed/lFPK2Uik_)
-* Pippa, Sydney -- [sketch](https://editor.p5js.org/meyerss/full/I-pxQApAi)
+* Cy, Lizzy -- Lizzy [Calls ](https://editor.p5js.org/etc319/sketches/iQ1DdwTRi), [Fullscreen](https://editor.p5js.org/etc319/full/iQ1DdwTRi)
 
 *** 
 
