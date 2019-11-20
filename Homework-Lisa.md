@@ -192,10 +192,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Google Slides](https://docs.google.com/presentation/d/1Kkw4MZnGqJmrY6aJxuQUZOt5x8DhFJ1xharYtTIU_5A/edit?usp=sharing) | [Obama State of the Union Addresses](http://www.gutenberg.org/cache/epub/50950/pg50950.txt) | [RiTa Library](https://cdnjs.com/libraries/rita) 
 * Class Example 1 – [String Basics](https://editor.p5js.org/lisajamhoury/sketches/5RBKVLXjn)
 * Class Example 2 — [RiTa Sentence and Word Visual — OG](https://editor.p5js.org/lisajamhoury/sketches/qpMQwCZmn) | This version draws all the words only once, then shows the word on rollover to the side in a box
-* Class Example 3 — [RiTa Sentence and Word Visual — Elizabeth version](https://editor.p5js.org/lisajamhoury/sketches/Z7Xfv8BtF) | This version draws all the words on each draw loop and draws the word over top of the words at the mouse position
- 
-### Reference Links 
-* Coming soon... 
+* Class Example 3 — [RiTa Sentence and Word Visual — Elizabeth version](https://editor.p5js.org/lisajamhoury/sketches/Z7Xfv8BtF) | This version draws all the words on each draw loop and draws the word over top of the words at the mouse position. I agree it's a better way to do things, but it runs just a bit slow. 
 
 ### Final Project — Choose Your Own Adventure
 
