@@ -196,9 +196,7 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Class References 
 
-* [RiTa Reference](https://rednoise.org/rita/reference/index.php)
-* [Coding Train RiTa tutorial](https://www.youtube.com/watch?v=lIPEvh8HbGQ) 
-* [Introduction to RiTaJS by Allison Parrish](https://creative-coding.decontextualize.com/intro-to-ritajs/)
+* [RiTa Reference](https://rednoise.org/rita/reference/index.php) | [Coding Train RiTa tutorial](https://www.youtube.com/watch?v=lIPEvh8HbGQ) | [Introduction to RiTaJS by Allison Parrish](https://creative-coding.decontextualize.com/intro-to-ritajs/)
 * [Darius Kazemi Sorting Bot](http://tinysubversions.com/notes/sorting-bot/) 
 * [ml5 Word2Vec](https://learn.ml5js.org/docs/#/reference/word2vec) | [ml5 CharRNN](https://learn.ml5js.org/docs/#/reference/charrnn)
 * Other references from class are in the Google Slides
