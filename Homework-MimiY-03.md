@@ -38,7 +38,7 @@
 * Lu Lyu and Tina -- [rain drops](https://editor.p5js.org/falsesugar/sketches/UqJUupWZA)
 * Alvaro and Rachel -- [DenseInsect](https://editor.p5js.org/lacouture100/sketches/f-UH7DpKk), [Alvaro's Blog](http://alvarolacouture.com/nyu-itp/icm-sound/)
 * Benben and Emily -- [Bitch Beat](https://editor.p5js.org/madebyemily/sketches/W31Bw-Gu4), [Bitch Blog Post](https://emilyzhaoblog.wordpress.com/2019/11/20/11-coding-a-sound-experience/)
-* Filmon and Sammy -- [Frission Heartbreak](https://editor.p5js.org/SamuelSords/sketches/fnE0fuWov), [Sammy](https://editor.p5js.org/SamuelSords/sketches/tssqbfDNN)[Filmon](https://editor.p5js.org/filmonabraham/sketches/7jKr6-MDF)
+* Filmon and Sammy -- [Frission Heartbreak](https://editor.p5js.org/SamuelSords/sketches/fnE0fuWov), [ Sammy ](https://editor.p5js.org/SamuelSords/sketches/tssqbfDNN)[ Filmon ](https://editor.p5js.org/filmonabraham/sketches/7jKr6-MDF)
 ***
 
 ## Week 10
