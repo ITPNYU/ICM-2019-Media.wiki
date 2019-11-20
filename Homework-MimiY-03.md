@@ -37,6 +37,7 @@
 * Stacy and Shannel -- [Meditative beats](https://editor.p5js.org/stacyy83/sketches/Dkoo3b6UO), [Stacy's Blog](https://medium.com/stacys-itp-blog/week11-audio-presentation-df985c6d5eaa)
 * Lu Lyu and Tina -- [rain drops](https://editor.p5js.org/falsesugar/sketches/UqJUupWZA)
 * Alvaro and Rachel -- [DenseInsect](https://editor.p5js.org/lacouture100/sketches/f-UH7DpKk), [Alvaro's Blog](http://alvarolacouture.com/nyu-itp/icm-sound/)
+* Benben and Emily -- [Bitch Beat](https://editor.p5js.org/madebyemily/sketches/W31Bw-Gu4), [Bitch Blog Post](https://emilyzhaoblog.wordpress.com/2019/11/20/11-coding-a-sound-experience/)
 ***
 
 ## Week 10
