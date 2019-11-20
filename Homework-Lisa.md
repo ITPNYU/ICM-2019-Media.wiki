@@ -213,7 +213,7 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Read / Watch for Next Class 
 
-#### Readings 
+#### Readings / Watchings
 * [Eyeo 2013 Stefanie Posavec](https://vimeo.com/72246588)
 * [Art and the API, Jer Thorp](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
 * [Machine Bias, ProPublica](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)
