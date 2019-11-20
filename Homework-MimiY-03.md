@@ -33,7 +33,7 @@
    * Ben and Katie -- [Ben's Blog](https://wp.nyu.edu/benjaminmoll/p5-js-sound-project-with-katie-han/), [Katie's Blog](https://www.katiewhan.com/itp-blog/2019/11/18/sound-composition), [SoundProgression](https://editor.p5js.org/benjamin-moll/sketches/E339qK-oJ), [Fullscreen](https://editor.p5js.org/benjamin-moll/embed/E339qK-oJ)
    * MingXi and Nok -- [piece](https://editor.p5js.org/nj1144/sketches/D6ctPShd0)
    * Sarah and Pablo -- [ICM: Sound in a DJ Pad] (https://sal5014.wixsite.com/itpblogs/blog/icm-sound-in-a-dj-pad), [40 cell grid + Sound] (https://editor.p5js.org/sarahliriano/embed/YBF89eN_v)
-
+* Gil and Sheng -- [yo digits](https://editor.p5js.org/gsper/sketches/XhVBJ21FR)
 ***
 
 ## Week 10
