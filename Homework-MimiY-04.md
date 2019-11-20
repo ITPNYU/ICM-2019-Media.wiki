@@ -34,6 +34,7 @@
 * Beste, Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/JOK1Uyl-6)
 * Wei,Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/jDpLpDAVw),[blog](https://wp.nyu.edu/weikang/icm-week11-ml5-audio-wei-nikhil/)
 * Cy, Lizzy -- Lizzy [blog](https://www.lizzy-chiappini.com/icm/calls), [Calls ](https://editor.p5js.org/etc319/sketches/iQ1DdwTRi), [Fullscreen](https://editor.p5js.org/etc319/full/iQ1DdwTRi)
+* Zack, Emma -- [blog](https://emogrime.com/icm/everything-is-fine), [sketch](https://editor.p5js.org/emogrime/sketches/J3kFJ5efP), [fullscreen](https://editor.p5js.org/emogrime/embed/J3kFJ5efP)
 
 *** 
 
