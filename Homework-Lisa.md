@@ -207,7 +207,7 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Final Project — Choose Your Own Adventure
 
 * Final projects are due in three weeks, on December 11.
-* You can choose to either continue working on smaller one-off topical assignments for the next two weeks OR do one larger final project over the next two weeks. 
+* You can choose to EITHER continue working on smaller one-off topical assignments for the next two weeks OR do one larger final project over the next two weeks. 
 * For the final presentation you will EITHER present your one-week data assignment OR a project of your choosing that you have worked on for the upcoming two class assignments.
 * If you choose to work on a final project of your choosing, you still must submit documentation of your progress for our next class on Nov 20. Show me you wrote some code please :)   
 * If you'd like to work with a partner on your multi-week final project, please email me (lisa.jamhoury@nyu.edu) to let me know before our next class on Nov 20. Partner work is great, but you both still need to submit documentation of your work.
