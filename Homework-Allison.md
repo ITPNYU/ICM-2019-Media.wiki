@@ -140,13 +140,32 @@ Continue work on sound sketch (see previous week for brief), due next week. Also
 
 ## Week 5: Text
 
+Allison's notes:
+
 * [Text and type](http://creative-coding.decontextualize.com/text-and-type/)
 * [Intro to RiTa.js](http://creative-coding.decontextualize.com/intro-to-ritajs/)
 
+### Assignment
+
+First, [review curriculum material for next week](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md). (We'll likely only cover a small subset of this material in class, but there is a lot of material in there that may be useful to you!)
+
+Then, come up with a proposal for your final project. Everyone will have 2–3 minutes to discuss their idea in class.
+
 ## Week 6: Data
 
+* More text analysis
 * Loading external data sources
 
 ## Week 7: Final project presentations
 
-More info TK.
+Each student will have 5–8 minutes to present their final project. From the syllabus: in the course of making your final project, "[y]ou are expected to push your abilities to produce something that utilizes what you have learned in the class that is useful in some manner to yourself or the world." Interpret that how you may!
+
+## Final Project Documentation
+
+It's up to you to figure out how to best document your project, here are some guidelines if you aren't sure what to include.
+
+* Title
+* Brief written description
+* Visual Documentation: sketch running online, images, video, etc.
+* References: links to related projects, code samples, etc.
+* Source code (please cite your sources in the code comments)
