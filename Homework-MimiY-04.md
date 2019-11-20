@@ -32,7 +32,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
 * Na, Jake -- [sketch](https://editor.p5js.org/lucidprojects/sketches/g0ms-IWga)
 * Beste, Dina -- [Sketch](https://editor.p5js.org/dinakhalil1/sketches/JOK1Uyl-6)
-* Wei,Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/jDpLpDAVw),[blog](https://wp.nyu.edu/weikang/icm-week11-ml5-audio-wei-nikhil/)
+* Wei,Nikhil -- [sketch](https://editor.p5js.org/nkumar23/sketches/jDpLpDAVw),[blog](https://wp.nyu.edu/weikang/icm-week11-ml5-audio-wei-nikhil/), [fullscreen] (https://editor.p5js.org/nkumar23/full/jDpLpDAVw)
 * Cy, Lizzy -- Lizzy [blog](https://www.lizzy-chiappini.com/icm/calls), [Calls ](https://editor.p5js.org/etc319/sketches/iQ1DdwTRi), [Fullscreen](https://editor.p5js.org/etc319/full/iQ1DdwTRi)
 * Zack, Emma -- [blog](https://emogrime.com/icm/everything-is-fine), [sketch](https://editor.p5js.org/emogrime/sketches/J3kFJ5efP), [fullscreen](https://editor.p5js.org/emogrime/embed/J3kFJ5efP)
 * Tianjun,Zan -- [sketch-edit](https://editor.p5js.org/Tianjun7777777/sketches/NR5vM9VjM),[sketch-fullscreen](https://editor.p5js.org/Tianjun7777777/full/NR5vM9VjM)
