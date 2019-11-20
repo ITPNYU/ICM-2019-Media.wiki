@@ -37,6 +37,7 @@
 * Zack, Emma -- [blog](https://emogrime.com/icm/everything-is-fine), [sketch](https://editor.p5js.org/emogrime/sketches/J3kFJ5efP), [fullscreen](https://editor.p5js.org/emogrime/embed/J3kFJ5efP)
 * Tianjun,Zan -- [sketch-edit](https://editor.p5js.org/Tianjun7777777/sketches/NR5vM9VjM),[sketch-fullscreen](https://editor.p5js.org/Tianjun7777777/full/NR5vM9VjM)
 * Pippa,Sydney -- [sketch](https://editor.p5js.org/meyerss/full/I-pxQApAi)
+* Wen, Christina -- [sketch](https://editor.p5js.org/wenchen1114/sketches/9gCO6tZjl), [fullscreen](https://editor.p5js.org/wenchen1114/full/GFAKY1uBa)
 *** 
 
 ## Week 10
