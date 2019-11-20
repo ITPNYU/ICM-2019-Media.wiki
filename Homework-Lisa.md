@@ -189,7 +189,7 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Class Notes
 
-* [Google Slides](https://docs.google.com/presentation/d/1Kkw4MZnGqJmrY6aJxuQUZOt5x8DhFJ1xharYtTIU_5A/edit?usp=sharing) | [Obama State of Unions](http://www.gutenberg.org/cache/epub/50950/pg50950.txt) | [RiTa Library](https://cdnjs.com/libraries/rita) 
+* [Google Slides](https://docs.google.com/presentation/d/1Kkw4MZnGqJmrY6aJxuQUZOt5x8DhFJ1xharYtTIU_5A/edit?usp=sharing) | [Obama State of the Union Addresses](http://www.gutenberg.org/cache/epub/50950/pg50950.txt) | [RiTa Library](https://cdnjs.com/libraries/rita) 
  
 ### Reference Links 
 * Coming soon... 
