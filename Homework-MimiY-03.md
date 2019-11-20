@@ -154,6 +154,8 @@
 ## Week 12
 * RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regexr.com/)
    - [A string, character by character.]()
    - [loadStrings() and processing text]()
    - [word count]()   
