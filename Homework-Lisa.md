@@ -194,6 +194,15 @@ If you find yourself struggling, remember that you have many forms of support th
 * Class Example 2 — [RiTa Sentence and Word Visual — OG](https://editor.p5js.org/lisajamhoury/sketches/qpMQwCZmn) | This version draws all the words only once, then shows the word on rollover to the side in a box
 * Class Example 3 — [RiTa Sentence and Word Visual — Elizabeth version](https://editor.p5js.org/lisajamhoury/sketches/Z7Xfv8BtF) | This version draws all the words on each draw loop and draws the word over top of the words at the mouse position. I agree it's a better way to do things, but it runs just a bit slow. 
 
+### Class References 
+
+* [RiTa Reference](https://rednoise.org/rita/reference/index.php)
+* [Coding Train RiTa tutorial](https://www.youtube.com/watch?v=lIPEvh8HbGQ) 
+* [Introduction to RiTaJS by Allison Parrish](https://creative-coding.decontextualize.com/intro-to-ritajs/)
+* [Darius Kazemi Sorting Bot](http://tinysubversions.com/notes/sorting-bot/) 
+* [ml5 Word2Vec](https://learn.ml5js.org/docs/#/reference/word2vec) | [ml5 CharRNN](https://learn.ml5js.org/docs/#/reference/charrnn)
+* Other references from class are in the Google Slides
+
 ### Final Project — Choose Your Own Adventure
 
 * Final projects are due in three weeks, on December 11.
