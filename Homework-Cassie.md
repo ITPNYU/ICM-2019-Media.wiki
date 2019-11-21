@@ -254,3 +254,19 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
      * **Collect questions for your classmates.**
         * What are you unsure of? Conceptually and technically.
   - Share your project proposal with your assigned partner. Include the feedback in your blog post. 
+
+***
+
+## Week 13
+* RESOURCES FROM CLASS:
+    - [Week 6 - Data](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
+    - [List of Public APIs](https://github.com/public-apis/public-apis)
+    - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
+    - [Dog Images](https://editor.p5js.org/cassie/sketches/B11Sy67oX)
+    - [Corpora](https://github.com/dariusk/corpora)
+    - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
+    - Articles
+      - [An Artist Put Tinder and LinkedIn Profile Pics Side-By-Side](https://creators.vice.com/en_us/article/wnp4gb/an-artist-is-putting-tinder-and-linkedin-profile-pics-side-by-side)
+      - [Drawing Conclusions From Data](https://source.opennews.org/articles/statistically-sound-data-journalism/)
+      - [The Library of Missing Datasets](http://mimionuoha.com/the-library-of-missing-datasets/)
+      - [One Coffee? Your Total Is Some Personal Data.](http://nymag.com/intelligencer/2018/08/shiru-cafs-offer-students-free-coffee-for-harvested-data.html)
