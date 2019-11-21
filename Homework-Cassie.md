@@ -219,6 +219,15 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 
 ## Week 12
 * RESOURCES FROM CLASS:
+   - Context and Inspiration
+       - [How to Make a Dadaist Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html)
+       - [OuLiPo](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/), [Example Writing Exercises](http://www.languageisavirus.com/creative-writing-techniques/oulipo.php#.XdXpyTJKjOQ), [Sphinx by Anne Garréta](https://kenyonreview.org/reviews/sphinx-by-anne-garreta-738439/) is a novel in which the protagonists' genders are not revealed
+       - [Robin Sloan - Writing with the Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
+       - [Tracery.io](https://tracery.io/) Defining a grammar to generate text
+       - Library of Babel, [Website](https://libraryofbabel.info/) / [Short Story]
+       - [Allison Parrish - Compasses](http://sync.abue.io/issues/190705ap_sync2_27_compasses.pdf), uses [word2vec](https://www.youtube.com/watch?v=LSS_bos_TPI)
+       - [RiTa.js](http://rednoise.org/rita/), a JS library for applying computation to text
+(https://maskofreason.files.wordpress.com/2011/02/the-library-of-babel-by-jorge-luis-borges.pdf)
    - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
    - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
    - [Regular Expression Builder](https://regexr.com/)
