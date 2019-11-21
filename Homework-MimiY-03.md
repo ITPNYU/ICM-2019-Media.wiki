@@ -6,17 +6,17 @@
    - [A string, character by character.](https://editor.p5js.org/icm4.0/sketches/dqWmqXO3-)
    - [Random Text Generator](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
    - [National Anthem Word Count](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)   
+   - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
 
 * READ AND WATCH:
    - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
       * How do we test understanding in humans?
    - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
-   - Read [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
+   - If you're interested, read [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
       * Is this a good idea?
 
 * DO:
-   - [Complete this Worksheet](https://docs.google.com/document/d/1zU9XT4KT2lDqcQ_sfO74Jmv8T61jIXpUUS1kqVyga4c/edit?usp=sharing)
-   - [Complete the Data Thought Experiment on the Worksheet - Question 3](https://docs.google.com/document/d/1zU9XT4KT2lDqcQ_sfO74Jmv8T61jIXpUUS1kqVyga4c/edit?usp=sharing)
+   - [Complete this Worksheet](https://docs.google.com/document/d/1POSOa_tTMecRNrHu_MpCzrD8iwUxPft3RdnzRFIa0Yw/edit?usp=sharing)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
 ### Questions | [Examples](Example-Questions)
