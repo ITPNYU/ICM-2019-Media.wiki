@@ -17,7 +17,9 @@
 
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1zU9XT4KT2lDqcQ_sfO74Jmv8T61jIXpUUS1kqVyga4c/edit?usp=sharing)
+   - [Complete the Data Thought Experiment on the Worksheet - Question 3](https://docs.google.com/document/d/1zU9XT4KT2lDqcQ_sfO74Jmv8T61jIXpUUS1kqVyga4c/edit?usp=sharing)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
+
 
 ### Questions | [Examples](Example-Questions)
 * Your question here
