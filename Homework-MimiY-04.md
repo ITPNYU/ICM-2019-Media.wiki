@@ -14,6 +14,11 @@
    - If you're interested, read [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
       * Is this a good idea?
 
+* ADDITIONAL RESOURCES
+   * [Comparative word frequency analysis to find unique keywords.](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md#going-further)
+   * [Tutorials on how to get data from web services.](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#data-apis-and-json)
+
+
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1POSOa_tTMecRNrHu_MpCzrD8iwUxPft3RdnzRFIa0Yw/edit?usp=sharing)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
