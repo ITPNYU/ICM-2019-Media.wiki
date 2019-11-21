@@ -244,4 +244,12 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
       * Is this a good idea?
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
-   - Write a final project proposal on your blog. Gather questions, code samples and source material (images, sounds, colors, text).
+   - Write a final project proposal on your blog.
+     * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+     * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+     * **Collect code**: Your own sketches. Other people's sketches.
+     * **Collect ideas for a title?**
+     * **Collect ideas for 1-sentence description?**
+     * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+     * **Collect questions for your classmates.**
+        * What are you unsure of? Conceptually and technically.
