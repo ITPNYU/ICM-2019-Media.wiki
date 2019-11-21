@@ -16,7 +16,7 @@
       * Is this a good idea?
 
 * DO:
-   - [Complete this Worksheet](https://docs.google.com/document/d/1POSOa_tTMecRNrHu_MpCzrD8iwUxPft3RdnzRFIa0Yw/edit?usp=sharing)
+   - [Complete this Worksheet](https://docs.google.com/document/d/1zU9XT4KT2lDqcQ_sfO74Jmv8T61jIXpUUS1kqVyga4c/edit?usp=sharing)
    - Start gathering questions, code samples and source material (images, sounds, colors, text) for your final project. 
 
 ### Questions | [Examples](Example-Questions)
