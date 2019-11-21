@@ -253,3 +253,4 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
      * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
      * **Collect questions for your classmates.**
         * What are you unsure of? Conceptually and technically.
+  - Share your project proposal with your assigned partner. Include the feedback in your blog post. 
