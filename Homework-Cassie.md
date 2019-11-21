@@ -254,6 +254,15 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
      * **Collect questions for your classmates.**
         * What are you unsure of? Conceptually and technically.
   - Share your project proposal with your assigned partner. Include the feedback in your blog post. 
+  - Partners:
+    1. Vanessa and Ruixuan
+    2. Aditya and Douglas
+    3. Name (Atchareeya) and Cy
+    4. Erkin and Jan
+    5. Patrick and Ashwita
+    6. Helen and Lanni
+    7. Will and Neta
+    8. Sam and Fernando
 
 ***
 
