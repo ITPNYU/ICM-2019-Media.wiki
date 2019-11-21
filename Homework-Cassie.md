@@ -220,19 +220,20 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 ## Week 12
 * RESOURCES FROM CLASS:
    - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
-   - [A string, character by character.]()
-   - [loadStrings() and processing text]()
-   - [word count]()   
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regexr.com/)
+   - [A string, character by character.](https://editor.p5js.org/icm4.0/sketches/dqWmqXO3-)
+   - [Random Text Generator](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+   - [National Anthem Word Count](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)   
+   - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
 
 * READ AND WATCH:
-   - [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
-   - [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
-   - Option 1: Discuss Data
-      * [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
-      * [Complete the Thought Experiment on the Worksheet - Q3]
-   - Option 2: Discuss Final Project Ideas
-      * [Complete Spreadsheet - 1 column per project.](https://docs.google.com/spreadsheets/d/1ngtqV5y_slTArqgj5V3DAmrVy8pGKwO_dif4O3XgT28/edit?usp=sharing)
-
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+      * How do we test understanding in humans?
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - [Complete the Data Thought Experiment on the Worksheet - Question 3](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
+   - Read [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
+      * Is this a good idea?
 * DO:
    - [Complete this Worksheet](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
    - Write a final project proposal on your blog. Gather questions, code samples and source material (images, sounds, colors, text).
