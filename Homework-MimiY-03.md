@@ -211,8 +211,7 @@
 
 ***
 
-Week 13
-## Week 12
+## Week 13
 * RESOURCES FROM CLASS:
    - [Data](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
    - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
