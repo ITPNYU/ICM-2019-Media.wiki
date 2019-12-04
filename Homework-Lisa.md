@@ -246,8 +246,8 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1uhC6cYDjBwbW8FxPXJgJPtF12mGo8A2iW-djiSOYUR0/edit?usp=sharing) 
 * Everyone must do the worksheet, then you can choose between two options: 
-* Option 1: Create a sketch that manipulates data in some way. Visualize it. Generate it. Reorder it. The options are boundless! No matter what you do, be intentional about your data source and explain your rationale in your blog documentation. 
+* Option 1: Create a sketch that manipulates data in some way. Visualize it. Generate it. Reorder it. The options are boundless! No matter what you do, be intentional about your data source and explain your rationale in your documentation. 
 * Option 2: Complete work on your final project. 
-* Prepare a 5-minute presentation about your final. Explain the project, show documentation, show code, explain "successes" and "challenges." Have either working code or a video to show. Explain how you might take this project further. How is this project useful or relevant to you or others? How do you feel about WHY you want to use code in your work now compared with the beginning of the semester?
+* Prepare a 5-minute presentation about your final project (option 1 or 2 above). Explain the project, show documentation, show code, explain "successes" and "challenges." Have either working code or a video to show. Explain how you might take this project further. How is this project useful or relevant to you or others? How do you feel about WHY you want to use code in your work now compared with the beginning of the semester?
 * Create a blog post documenting your work. Include topics covered in your final presentation in your blog post. 
 * Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
