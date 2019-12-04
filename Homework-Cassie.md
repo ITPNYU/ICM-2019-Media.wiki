@@ -271,6 +271,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
     - [Week 6 - Data](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md)
     - [List of Public APIs](https://github.com/public-apis/public-apis)
     - [Dog Images](https://editor.p5js.org/cassie/sketches/B11Sy67oX)
+    - [NY Times API Example](https://editor.p5js.org/cassie/sketches/S1DE-p7iX)
     - [Corpora](https://github.com/dariusk/corpora)
     - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
     - [Teachable Machine Example](https://editor.p5js.org/codingtrain/sketches/PoZXqbu4v)
