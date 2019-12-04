@@ -235,4 +235,19 @@ If you find yourself struggling, remember that you have many forms of support th
 * Watch Week 6 videos under "[Data, APIs, and JSON](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#data-apis-and-json)" and "[Loading Data and Callbacks](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#loading-data-and-callbacks)"
 * Optional: "[Specific API Examples](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/06_data.md#specific-api-examples)"
 
+## Week 6 — Dec 4, 2019
 
+### Class Notes
+
+* [Google Slides]()
+
+### Class References
+
+### Assignments 
+* [Complete this worksheet]() 
+* Everyone must do the worksheet, then you can choose between two options: 
+* Option 1: Create a sketch that manipulates data in some way. Visualize it. Generate it. Reorder it. The options are boundless! No matter what you do, be intentional about your data source and explain your rationale in your blog documentation. 
+* Option 2: Complete work on your final project. 
+* Prepare a 5-minute presentation about your final. Explain the project, show documentation, show code, explain "successes" and "challenges."
+* Create a blog post documenting your work. Include links to other projects that serve as references, inspiration, or deal with similar ideas as your sketch. 
+* Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
