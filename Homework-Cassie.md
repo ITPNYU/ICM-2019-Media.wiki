@@ -276,6 +276,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
     - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
     - [Teachable Machine Example](https://editor.p5js.org/codingtrain/sketches/PoZXqbu4v)
     - [Talk To TransFormer](https://talktotransformer.com/)
+    - [ml5 examples in the p5.js Web Editor](https://editor.p5js.org/ml5/sketches)
     - Articles - Data
       - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
       - [An Artist Put Tinder and LinkedIn Profile Pics Side-By-Side](https://creators.vice.com/en_us/article/wnp4gb/an-artist-is-putting-tinder-and-linkedin-profile-pics-side-by-side)
