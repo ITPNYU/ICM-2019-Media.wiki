@@ -274,6 +274,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
     - [NY Times API Example](https://editor.p5js.org/cassie/sketches/S1DE-p7iX)
     - [Corpora](https://github.com/dariusk/corpora)
     - [JSON Formatter](https://jsonformatter.curiousconcept.com/)
+    - [Basic Teachable Machine](https://editor.p5js.org/ml5/sketches/vLZeBcefYrY)
     - [Teachable Machine Example](https://editor.p5js.org/codingtrain/sketches/PoZXqbu4v)
     - [Talk To TransFormer](https://talktotransformer.com/)
     - [ml5 examples in the p5.js Web Editor](https://editor.p5js.org/ml5/sketches)
