@@ -239,7 +239,7 @@ If you find yourself struggling, remember that you have many forms of support th
 
 ### Class Notes
 
-* [Google Slides]()
+* [Google Slides](https://docs.google.com/presentation/d/19U4j0c7_GYRLNAtpL-oIZXxJZJOi03LwUXJQaJtLrZ8/edit?usp=sharing)
 
 ### Class References
 
