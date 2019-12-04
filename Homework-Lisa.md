@@ -244,7 +244,7 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class References
 
 ### Assignments 
-* [Complete this worksheet]() 
+* [Complete this worksheet](https://docs.google.com/document/d/1uhC6cYDjBwbW8FxPXJgJPtF12mGo8A2iW-djiSOYUR0/edit?usp=sharing) 
 * Everyone must do the worksheet, then you can choose between two options: 
 * Option 1: Create a sketch that manipulates data in some way. Visualize it. Generate it. Reorder it. The options are boundless! No matter what you do, be intentional about your data source and explain your rationale in your blog documentation. 
 * Option 2: Complete work on your final project. 
