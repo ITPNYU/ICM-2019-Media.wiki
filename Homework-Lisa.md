@@ -240,9 +240,14 @@ If you find yourself struggling, remember that you have many forms of support th
 ### Class Notes
 
 * [Google Slides](https://docs.google.com/presentation/d/19U4j0c7_GYRLNAtpL-oIZXxJZJOi03LwUXJQaJtLrZ8/edit?usp=sharing)
+* Class Example 1 — [Obama State of Union with Giphy API](https://editor.p5js.org/lisajamhoury/sketches/A2EFUAfXSS)
 
 ### Class References
 
+* Coding Train [Async/Await Part 1](https://www.youtube.com/watch?v=XO77Fib9tSI) | [Async/Await Part 2](https://www.youtube.com/watch?v=chavThlNz3s)
+* [Javascript template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
+* [Chrome JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
+* [Sidewalk Toronto and Why Smarter is Not Better](https://medium.com/datadriveninvestor/sidewalk-toronto-and-why-smarter-is-not-better-b233058d01c8), Jutta Treviranus | See "Instructive failure" section for wheelchair story we discussed in class. 
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1uhC6cYDjBwbW8FxPXJgJPtF12mGo8A2iW-djiSOYUR0/edit?usp=sharing) 
 * Everyone must do the worksheet, then you can choose between two options: 
@@ -251,3 +256,28 @@ If you find yourself struggling, remember that you have many forms of support th
 * Prepare a 5-minute presentation about your final project (option 1 or 2 above). Explain the project, show documentation, show code, explain "successes" and "challenges." Have either working code or a video to show. Explain how you might take this project further. How is this project useful or relevant to you or others? How do you feel about WHY you want to use code in your work now compared with the beginning of the semester?
 * Create a blog post documenting your work. Include topics covered in your final presentation in your blog post. 
 * Add sketch, documentation and a question to [the homework form](https://forms.gle/EcDu1cv6eu5GgxRF9) the evening before class. 
+
+### Final Presentation Order 
+
+1. Jason
+2. Abby 
+3. Rae
+4. Julie
+5. Dan Qi
+6. Tianxu
+7. Simone
+8. Yiting
+9. Tirta
+
+Course evaluations and Break 
+
+1. KJ
+2. Elizabeth
+3. Julian
+4. Youngmin
+5. Mel
+6. Nailah
+7. Elena
+8. Themis
+9. Schuyler
+
