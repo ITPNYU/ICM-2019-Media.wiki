@@ -14,6 +14,55 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
 [Homework Responses](https://docs.google.com/spreadsheets/d/1kZQRzkIsmLauc0AMITXUMnJ78SjYrFLVDGnRTTKDKZQ/edit?usp=sharing)
 ***
 
+## Week 12
+* RESOURCES FROM CLASS:
+   - Context and Inspiration
+       - [How to Make a Dadaist Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html)
+       - [OuLiPo](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/), [Example Writing Exercises](http://www.languageisavirus.com/creative-writing-techniques/oulipo.php#.XdXpyTJKjOQ), [Sphinx by Anne Garréta](https://kenyonreview.org/reviews/sphinx-by-anne-garreta-738439/) is a novel in which the protagonists' genders are not revealed
+       - [Robin Sloan - Writing with the Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
+       - [Tracery.io](https://tracery.io/) Defining a grammar to generate text
+       - Library of Babel, [Website](https://libraryofbabel.info/) / [Short Story](https://maskofreason.files.wordpress.com/2011/02/the-library-of-babel-by-jorge-luis-borges.pdf)
+       - [Allison Parrish - Compasses](http://sync.abue.io/issues/190705ap_sync2_27_compasses.pdf), uses [word2vec](https://www.youtube.com/watch?v=LSS_bos_TPI)
+       - [RiTa.js](http://rednoise.org/rita/), a JS library for applying computation to text
+   - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
+   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
+   - [Regular Expression Builder](https://regexr.com/)
+   - [A string, character by character.](https://editor.p5js.org/icm4.0/sketches/dqWmqXO3-)
+   - [Random Text Generator](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
+   - [National Anthem Word Count](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)   
+   - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
+
+* READ AND WATCH:
+   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
+      * How do we test understanding in humans?
+   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
+   - [Complete the Data Thought Experiment on the Worksheet - Question 3](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
+   - Read [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
+      * Is this a good idea?
+* DO:
+   - [Complete this Worksheet](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
+   - Write a final project proposal on your blog.
+     * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+     * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+     * **Collect code**: Your own sketches. Other people's sketches.
+     * **Collect ideas for a title?**
+     * **Collect ideas for 1-sentence description?**
+     * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+     * **Collect questions for your classmates.**
+        * What are you unsure of? Conceptually and technically.
+  - Share your project proposal with your assigned partner. Include the feedback in your blog post. 
+  - Partners:
+    1. Vanessa and Ruixuan
+    2. Aditya and Douglas
+    3. Name (Atchareeya) and Cy
+    4. Erkin and Jan
+    5. Patrick and Ashwita
+    6. Helen and Lanni
+    7. Will and Neta
+    8. Sam and Fernando
+
+***
+
 ## Week 11
 * RESOURCES FROM CLASS:
    - [Sound Part 2](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/04_sound.md)
@@ -214,55 +263,6 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
    * [Computational Color](http://printingcode.runemadsen.com/lecture-color/) (Don't worry about Rune.js example code.) | [Accompanying code examples written in p5.js](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * [Make your pictures beautiful with a touch of deep learning magic](https://towardsdatascience.com/make-your-pictures-beautiful-with-a-touch-of-machine-learning-magic-31672daa3032) v. [The Mona Lisa](https://en.wikipedia.org/wiki/Mona_Lisa)
    * [Introduction to Neural Networks and Pixel Analysis](https://www.youtube.com/watch?v=aircAruvnKk) (20 minutes, but be prepared to spend an hour. Don't try to watch on 2x speed.)
-
-***
-
-## Week 12
-* RESOURCES FROM CLASS:
-   - Context and Inspiration
-       - [How to Make a Dadaist Poem](https://www.writing.upenn.edu/~afilreis/88v/tzara.html)
-       - [OuLiPo](https://hyperallergic.com/172995/the-oulipo-groups-generative-word-games/), [Example Writing Exercises](http://www.languageisavirus.com/creative-writing-techniques/oulipo.php#.XdXpyTJKjOQ), [Sphinx by Anne Garréta](https://kenyonreview.org/reviews/sphinx-by-anne-garreta-738439/) is a novel in which the protagonists' genders are not revealed
-       - [Robin Sloan - Writing with the Machine](https://www.robinsloan.com/notes/writing-with-the-machine/)
-       - [Tracery.io](https://tracery.io/) Defining a grammar to generate text
-       - Library of Babel, [Website](https://libraryofbabel.info/) / [Short Story](https://maskofreason.files.wordpress.com/2011/02/the-library-of-babel-by-jorge-luis-borges.pdf)
-       - [Allison Parrish - Compasses](http://sync.abue.io/issues/190705ap_sync2_27_compasses.pdf), uses [word2vec](https://www.youtube.com/watch?v=LSS_bos_TPI)
-       - [RiTa.js](http://rednoise.org/rita/), a JS library for applying computation to text
-   - [Text](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/05_text.md)
-   - [String documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-   - [Regular Expression Builder](https://regexr.com/)
-   - [A string, character by character.](https://editor.p5js.org/icm4.0/sketches/dqWmqXO3-)
-   - [Random Text Generator](https://editor.p5js.org/icm4.0/sketches/cgHx2OeKd)
-   - [National Anthem Word Count](https://editor.p5js.org/icm4.0/sketches/-mE9aOLiU)   
-   - [Virgeon Word Chain](https://editor.p5js.org/mimi/sketches/iMk26bcC2)
-
-* READ AND WATCH:
-   - Read [Machines Beat Humans on a Reading Test. But Do They Understand?](https://www.quantamagazine.org/machines-beat-humans-on-a-reading-test-but-do-they-understand-20191017)
-      * How do we test understanding in humans?
-   - Watch [Teachable Machine: Image Classification](https://www.youtube.com/watch?v=kwcillcWOg0)
-   - [Complete the Data Thought Experiment on the Worksheet - Question 3](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
-   - Read [Human Contact is Now a Luxury Good](https://www.nytimes.com/2019/03/23/sunday-review/human-contact-luxury-screens.html)
-      * Is this a good idea?
-* DO:
-   - [Complete this Worksheet](https://docs.google.com/document/d/1s-xcbLIGGiWCfhzX588gFI2-2jMXB5WmIrJywU5KN2w/edit)
-   - Write a final project proposal on your blog.
-     * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
-     * **Collect source material**: Drawings, Images, Videos, Sounds, Text
-     * **Collect code**: Your own sketches. Other people's sketches.
-     * **Collect ideas for a title?**
-     * **Collect ideas for 1-sentence description?**
-     * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
-     * **Collect questions for your classmates.**
-        * What are you unsure of? Conceptually and technically.
-  - Share your project proposal with your assigned partner. Include the feedback in your blog post. 
-  - Partners:
-    1. Vanessa and Ruixuan
-    2. Aditya and Douglas
-    3. Name (Atchareeya) and Cy
-    4. Erkin and Jan
-    5. Patrick and Ashwita
-    6. Helen and Lanni
-    7. Will and Neta
-    8. Sam and Fernando
 
 ***
 
