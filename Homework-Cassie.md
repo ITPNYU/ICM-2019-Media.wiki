@@ -287,6 +287,7 @@ Assignments are due _before class at 2PM_ each week. This is so I have time to l
     - Articles - Machine Learning
       - [Can a Machine Learn to Write for the New Yorker?](https://www.newyorker.com/magazine/2019/10/14/can-a-machine-learn-to-write-for-the-new-yorker)
 * DO:
+   - [Course evaluations](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1198/26179/T_ITP/10). They are due December 12th at midnight. We changed the structure of this class significantly from last year so any feedback is super helpful!
    - Your final project! You can take something you did earlier this semester and expand it. You can combine it with your pcomp final. You can scratch a new itch. Remember it is essentially a 2 week assignment.
    - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects.
       - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
