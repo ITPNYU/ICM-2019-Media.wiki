@@ -7,6 +7,7 @@
    - [Teachable Machine Example](https://editor.p5js.org/icm4.0/sketches/L_SiPZS5O)
    - [ASMR Boyfriend](https://www.nytimes.com/2019/10/02/style/asmr-boyfriend-sleep-videos.html)
 * DO:
+   - Course Evaluations [Link](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1198/23022/T_ITP/10) We made big changes this year, so we need feedback!
    - Your final project! You can take something you did earlier this semester and expand it. You can combine it with your pcomp final. You can scratch a new itch. Remember it is essentially a 2 week assignment.
    - Prepare a 5 minute presentation to demonstrate what your project does that emphasizes its computational aspects.
       - If your project is interactive, please be prepared to have someone else in the class interact with it to demo.
