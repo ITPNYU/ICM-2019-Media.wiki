@@ -283,7 +283,7 @@ Course evaluations and Break
 9. Schuyler
 
 
-## Week 6 — Dec 11, 2019 
+## Week 7 — Dec 11, 2019 
 
 ### Final Presentations! Schedule 
 
