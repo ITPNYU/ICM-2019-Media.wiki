@@ -248,6 +248,7 @@ If you find yourself struggling, remember that you have many forms of support th
 * [Javascript template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 * [Chrome JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en)
 * [Sidewalk Toronto and Why Smarter is Not Better](https://medium.com/datadriveninvestor/sidewalk-toronto-and-why-smarter-is-not-better-b233058d01c8), Jutta Treviranus | See "Instructive failure" section for wheelchair story we discussed in class. 
+
 ### Assignments 
 * [Complete this worksheet](https://docs.google.com/document/d/1uhC6cYDjBwbW8FxPXJgJPtF12mGo8A2iW-djiSOYUR0/edit?usp=sharing) 
 * Everyone must do the worksheet, then you can choose between two options: 
@@ -280,4 +281,18 @@ Course evaluations and Break
 7. Elena
 8. Themis
 9. Schuyler
+
+
+## Week 6 — Dec 11, 2019 
+
+### Final Presentations! Schedule 
+
+* 9:00am — First 9 presentations 
+* 10:00am — 10 minutes course evaluation  // 15 minute break
+* 10:30am — Second 9 presentations
+
+### Course Evaluation Links
+
+* [ITPG-GT - 2233 — Full Semester](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1198/23026/T_ITP/10)
+* [ITPG-GT - 2048 — Second 7 Weeks](https://m.albert.nyu.edu/app/student/nyuCrseEval/crseEval/1198/26184/T_ITP/10)
 
