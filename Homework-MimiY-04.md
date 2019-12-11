@@ -20,6 +20,7 @@
 * Christina -- Needs to connect to the TV!
 * Na -- [ICM Final](https://editor.p5js.org/nanachen/sketches/ftI1rQgjC)
 * Jake -- [ICM FINAL BLOG](https://jakesherwood.com/blog/icm/icm-final-climate-change-api-wordcloud),[sketch](https://editor.p5js.org/lucidprojects/sketches/QAcGoQoeE),[fullscreen](https://editor.p5js.org/lucidprojects/full/QAcGoQoeE)
+* Emma -- [ICM FINAL BLOG](https://emogrime.com/icm/draw-me-something), [sketch](https://editor.p5js.org/emogrime/sketches/vGsirV27T), [Fullscreen] (https://editor.p5js.org/emogrime/embed/vGsirV27T)
 ***
 
 ## Week 12
