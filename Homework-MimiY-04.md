@@ -19,6 +19,7 @@
    * Wei -- [ICM FINAL BLOG](https://wp.nyu.edu/weikang/dialogue-1st-semester-final-project/),[sketch](https://editor.p5js.org/veronicakang059/sketches/G3kk7HIJu)
 * Christina -- Needs to connect to the TV!
 * Na -- [ICM Final](https://editor.p5js.org/nanachen/sketches/ftI1rQgjC)
+* Jake -- [ICM FINAL BLOG](https://jakesherwood.com/blog/icm/icm-final-climate-change-api-wordcloud),[sketch](https://editor.p5js.org/lucidprojects/sketches/QAcGoQoeE),[fullscreen](https://editor.p5js.org/lucidprojects/full/QAcGoQoeE)
 ***
 
 ## Week 12
