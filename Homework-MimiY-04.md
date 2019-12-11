@@ -14,7 +14,7 @@
    - Post documentation in the form of a blog post. Ideally something visual, some written thoughts, and code. How do you feel about WHY you want to use code in your work now compared with the beginning of the semester? If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). If it is a collaboration, please describe your contribution to the project.
 
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
+   * Lulu -- [ICM FINAL](https://jiaolyuluwebsite.netlify.com/course/icm/post.9/), [Bamboo troops](https://editor.p5js.org/jiaolyulu/sketches/MThW8l8Yn), [Fullscreen](https://editor.p5js.org/jiaolyulu/full/MThW8l8Yn)
 
 ***
 
