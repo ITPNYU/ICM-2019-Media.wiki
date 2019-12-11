@@ -18,7 +18,7 @@
    * Dina -- [ICM Final!](https://dinashkhalil.wixsite.com/blog/post/icm-final), [Interactive Skeleton](https://editor.p5js.org/dinakhalil1/sketches/LAQKRek91), [Fullscreen](https://editor.p5js.org/dinakhalil1/embed/LAQKRek91).
    * Wei -- [ICM FINAL BLOG](https://wp.nyu.edu/weikang/dialogue-1st-semester-final-project/),[sketch](https://editor.p5js.org/veronicakang059/sketches/G3kk7HIJu)
 * Christina -- Needs to connect to the TV!
-* Na -- [ICM Final](https://editor.p5js.org/nanachen/sketches/ftI1rQgjC),[Blog](https://nachen.info/2019/12/10/confession-booth/)
+* Na -- [ICM Final](https://editor.p5js.org/nanachen/sketches/ftI1rQgjC), [Blog](https://nachen.info/2019/12/10/confession-booth/)
 * Jake -- [ICM FINAL BLOG](https://jakesherwood.com/blog/icm/icm-final-climate-change-api-wordcloud),[sketch](https://editor.p5js.org/lucidprojects/sketches/QAcGoQoeE),[fullscreen](https://editor.p5js.org/lucidprojects/full/QAcGoQoeE)
 * Emma -- [ICM FINAL BLOG](https://emogrime.com/icm/draw-me-something), [sketch](https://editor.p5js.org/emogrime/sketches/vGsirV27T), [Fullscreen](https://editor.p5js.org/emogrime/embed/vGsirV27T)
 ***
