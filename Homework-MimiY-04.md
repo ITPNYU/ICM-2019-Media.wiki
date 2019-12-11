@@ -24,6 +24,7 @@
 * Cy -- [ICM FINAL BLOG](https://cyberwitch666.wordpress.com/2019/12/11/black-projections-icm/), [sketch](https://editor.p5js.org/cyberwitch666/sketches/6wM9CWpFY)
 * Beste --[ICM FINAL BLOG](https://www.bestesaylar.com/icm-blog),[sketch](https://editor.p5js.org/bestesaylar/sketches/rjZRp_WNa)
 * Tianjun -- [ICM FINAL BLOG](https://wp.nyu.edu/vessel/2019/12/11/icm-final-project-comb-the-tree/)
+* Wen -- [ICM FINAL BLOG](https://www.kuanwenchen.com/icm/week14-make-the-final-project)
 ***
 
 ## Week 12
