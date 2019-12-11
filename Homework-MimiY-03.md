@@ -28,6 +28,7 @@
 * Rachel -- [final](https://editor.p5js.org/rcc428/sketches/Wl5UBfpY0)
 * Sheng -- [fullscreen](https://editor.p5js.org/sirhcnep/full/62ARRjZH6), [code](https://editor.p5js.org/sirhcnep/sketches/62ARRjZH6)
 * Gil - [code](https://editor.p5js.org/gsper/sketches/x7KBOJB_Z)
+* Zan--[Blog](https://wp.nyu.edu/siyuan_zan/2019/12/11/final-project/)
 
 ***
 
