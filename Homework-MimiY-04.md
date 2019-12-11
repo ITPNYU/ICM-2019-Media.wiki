@@ -15,7 +15,7 @@
 
 #### Homework Links
    * Lulu -- [ICM FINAL](https://jiaolyuluwebsite.netlify.com/course/icm/post.9/), [Bamboo troops](https://editor.p5js.org/jiaolyulu/sketches/MThW8l8Yn), [Fullscreen](https://editor.p5js.org/jiaolyulu/full/MThW8l8Yn)
-   * Dina -- [ICM Final!](https://dinashkhalil.wixsite.com/blog/post/icm-final), [Interactive Skeleton](https://editor.p5js.org/dinakhalil1/sketches/LAQKRek91), [Fullscreen](https://editor.p5js.org/dinakhalil1/embed/LAQKRek91).
+   * Dina -- [ICM Final!](https://dinashkhalil.wixsite.com/blog/post/icm-final), [Interactive Skeleton](https://editor.p5js.org/eglazkova/sketches/VkpwfJJJG), [Fullscreen](https://editor.p5js.org/dinakhalil1/embed/LAQKRek91).
    * Wei -- [ICM FINAL BLOG](https://wp.nyu.edu/weikang/dialogue-1st-semester-final-project/),[sketch](https://editor.p5js.org/veronicakang059/sketches/G3kk7HIJu)
 * Christina -- Needs to connect to the TV!
 * Na -- [ICM Final](https://editor.p5js.org/nanachen/sketches/ftI1rQgjC), [Blog](https://nachen.info/2019/12/10/confession-booth/)
