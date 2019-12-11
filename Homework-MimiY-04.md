@@ -21,7 +21,7 @@
 * Na -- [ICM Final](https://editor.p5js.org/nanachen/sketches/ftI1rQgjC), [Blog](https://nachen.info/2019/12/10/confession-booth/)
 * Jake -- [ICM FINAL BLOG](https://jakesherwood.com/blog/icm/icm-final-climate-change-api-wordcloud),[sketch](https://editor.p5js.org/lucidprojects/sketches/QAcGoQoeE),[fullscreen](https://editor.p5js.org/lucidprojects/full/QAcGoQoeE)
 * Emma -- [ICM FINAL BLOG](https://emogrime.com/icm/draw-me-something), [sketch](https://editor.p5js.org/emogrime/sketches/vGsirV27T), [Fullscreen](https://editor.p5js.org/emogrime/embed/vGsirV27T)
-* Cy -- [ICM FINAL BLOG}(https://cyberwitch666.wordpress.com/2019/12/11/black-projections-icm/), [sketch] (https://editor.p5js.org/cyberwitch666/sketches/6wM9CWpFY)
+* Cy -- [ICM FINAL BLOG](https://cyberwitch666.wordpress.com/2019/12/11/black-projections-icm/), [sketch](https://editor.p5js.org/cyberwitch666/sketches/6wM9CWpFY)
 ***
 
 ## Week 12
