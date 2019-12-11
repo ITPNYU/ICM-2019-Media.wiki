@@ -19,6 +19,7 @@
    * Mingxi -- [fullscreen](https://editor.p5js.org/moremoreismore/full/RC8IgVxEK), [code](https://editor.p5js.org/moremoreismore/sketches/RC8IgVxEK)
    * Benben -- [fullscreen](https://editor.p5js.org/bf1327/full/e2Z7CntxM),[code](https://editor.p5js.org/bf1327/sketches/e2Z7CntxM), [blog](https://benbenfan.squarespace.com/final-project)
    * Nok -- [fullscreen](https://editor.p5js.org/nj1144/full/HZ1_cS_ob), [code](https://editor.p5js.org/nj1144/sketches/HZ1_cS_ob)
+   * Katie -- [fullscreen](https://editor.p5js.org/katiewhan/embed/PStjV3lIn), [code](https://editor.p5js.org/katiewhan/sketches/PStjV3lIn)
 
 ***
 
