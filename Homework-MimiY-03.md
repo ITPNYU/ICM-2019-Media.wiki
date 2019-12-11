@@ -18,6 +18,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch), [Fullscreen](Embed Link to Sketch)
    * Mingxi -- [fullscreen](https://editor.p5js.org/moremoreismore/full/RC8IgVxEK), [code](https://editor.p5js.org/moremoreismore/sketches/RC8IgVxEK)
    * Benben -- [fullscreen](https://editor.p5js.org/bf1327/full/e2Z7CntxM),[code](https://editor.p5js.org/bf1327/sketches/e2Z7CntxM), [blog](https://benbenfan.squarespace.com/final-project)
+   * Nok -- [fullscreen](https://editor.p5js.org/nj1144/full/HZ1_cS_ob), [code](https://editor.p5js.org/nj1144/sketches/HZ1_cS_ob)
 
 ***
 
