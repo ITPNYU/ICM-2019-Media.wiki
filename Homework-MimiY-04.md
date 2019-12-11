@@ -25,6 +25,7 @@
 * Beste --[ICM FINAL BLOG](https://www.bestesaylar.com/icm-blog),[sketch](https://editor.p5js.org/bestesaylar/sketches/rjZRp_WNa)
 * Tianjun -- [ICM FINAL BLOG](https://wp.nyu.edu/vessel/2019/12/11/icm-final-project-comb-the-tree/)
 * Wen -- [ICM FINAL BLOG](https://www.kuanwenchen.com/icm/week14-make-the-final-project), [sketch](https://github.com/wenchen1114/ICM-Final/tree/master)
+* Lizzy -- [ICM FINAL BLOG] (https://www.lizzy-chiappini.com/icm/icm-final-code-with-pcomp-final)
 ***
 
 ## Week 12
