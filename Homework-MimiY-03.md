@@ -24,7 +24,7 @@
 * Tina -- [fullscreen](https://editor.p5js.org/falsesugar/embed/9avBE-HSz), [code](https://editor.p5js.org/falsesugar/sketches/9avBE-HSz)
 * Ben -- [ICM Final](https://wp.nyu.edu/benjaminmoll/final-project-icm-documentation/), [code](https://editor.p5js.org/benjamin-moll/sketches/_00u8GMRS),[fullscreen](https://editor.p5js.org/benjamin-moll/embed/_00u8GMRS)
 * Shannel -- [code](https://editor.p5js.org/Shanneldoshi-NYU/sketches/mTdgnlEAf),[blog](https://wp.nyu.edu/shanneldoshi/pcomp-final-proposal-idea/), [fullscreen](https://editor.p5js.org/Shanneldoshi-NYU/full/mTdgnlEAf),[video](https://vimeo.com/378805084)
-* Sarah -- [BLOG] (https://sal5014.wixsite.com/itpblogs/blog/icm-final-project), [CODE] (https://editor.p5js.org/sarahliriano/sketches/hAHDuhhrW), [FULL SCREEN] (https://editor.p5js.org/sarahliriano/embed/hAHDuhhrW), [VIDEO] (https://youtu.be/30YsUs4xbVw)
+* Sarah -- [BLOG] (https://sal5014.wixsite.com/itpblogs/blog/icm-final-project), [CODE] (https://editor.p5js.org/sarahliriano/sketches/hAHDuhhrW), [VIDEO] (https://youtu.be/30YsUs4xbVw)
 
 
 ***
