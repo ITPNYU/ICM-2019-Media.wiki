@@ -23,7 +23,7 @@
    * Stacy -- [ICM Final](https://medium.com/stacys-itp-blog/icm-final-aa4f415b1784), [fullscreen](https://editor.p5js.org/stacyy83/embed/LFS7CZNkO), [code](https://editor.p5js.org/stacyy83/sketches/LFS7CZNkO)
 * Tina -- [fullscreen](https://editor.p5js.org/falsesugar/embed/9avBE-HSz), [code](https://editor.p5js.org/falsesugar/sketches/9avBE-HSz)
 * Ben -- [ICM Final](https://wp.nyu.edu/benjaminmoll/final-project-icm-documentation/), [code](https://editor.p5js.org/benjamin-moll/sketches/_00u8GMRS),[fullscreen](https://editor.p5js.org/benjamin-moll/embed/_00u8GMRS)
-* Shannel -- [code](https://editor.p5js.org/Shanneldoshi-NYU/sketches/mTdgnlEAf),[blog](https://wp.nyu.edu/shanneldoshi/pcomp-final-proposal-idea/), [fullscreen](https://editor.p5js.org/Shanneldoshi-NYU/full/mTdgnlEAf)
+* Shannel -- [code](https://editor.p5js.org/Shanneldoshi-NYU/sketches/mTdgnlEAf),[blog](https://wp.nyu.edu/shanneldoshi/pcomp-final-proposal-idea/), [fullscreen](https://editor.p5js.org/Shanneldoshi-NYU/full/mTdgnlEAf),[video](https://vimeo.com/378805084)
 
 
 ***
