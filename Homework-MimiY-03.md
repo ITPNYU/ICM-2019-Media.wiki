@@ -30,6 +30,7 @@
 * Gil - [code](https://editor.p5js.org/gsper/sketches/x7KBOJB_Z)
 * Zan--[Blog](https://wp.nyu.edu/siyuan_zan/2019/12/11/final-project/)
 * Filmon --[code](https://editor.p5js.org/filmonabraham/sketches/OnYmA6Kc8)
+* Emily -- [Racing Thoughts](https://editor.p5js.org/madebyemily/sketches/6qFjQcDug)
 
 ***
 
