@@ -26,6 +26,7 @@
 * Shannel -- [code](https://editor.p5js.org/Shanneldoshi-NYU/sketches/mTdgnlEAf),[blog](https://wp.nyu.edu/shanneldoshi/pcomp-final-proposal-idea/), [fullscreen](https://editor.p5js.org/Shanneldoshi-NYU/full/mTdgnlEAf),[video](https://vimeo.com/378805084)
 * Sarah -- [BLOG] (https://sal5014.wixsite.com/itpblogs/blog/icm-final-project), [CODE] (https://editor.p5js.org/sarahliriano/sketches/hAHDuhhrW), [VIDEO] (https://youtu.be/30YsUs4xbVw)
 * Sheng -- [fullscreen](https://editor.p5js.org/sirhcnep/full/62ARRjZH6), [code](https://editor.p5js.org/sirhcnep/sketches/62ARRjZH6)
+* Gil - [code](https://editor.p5js.org/gsper/sketches/x7KBOJB_Z)
 
 ***
 
