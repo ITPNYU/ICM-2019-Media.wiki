@@ -27,7 +27,7 @@
 * Sarah -- [BLOG] (https://sal5014.wixsite.com/itpblogs/blog/icm-final-project), [CODE] (https://editor.p5js.org/sarahliriano/sketches/hAHDuhhrW), [VIDEO] (https://youtu.be/30YsUs4xbVw)
 * Rachel -- [final](https://editor.p5js.org/rcc428/sketches/Wl5UBfpY0)
 * Sheng -- [fullscreen](https://editor.p5js.org/sirhcnep/full/62ARRjZH6), [code](https://editor.p5js.org/sirhcnep/sketches/62ARRjZH6)
-* Gil - [code](https://editor.p5js.org/gsper/sketches/x7KBOJB_Z)
+* Gil - [code](https://editor.p5js.org/gsper/sketches/x7KBOJB_Z) [blog](http://www.gilsperling.com/final-project-concept-2/)
 * Zan--[Blog](https://wp.nyu.edu/siyuan_zan/2019/12/11/final-project/)
 * Filmon --[code](https://editor.p5js.org/filmonabraham/sketches/OnYmA6Kc8)
 * Emily -- [Racing Thoughts](https://editor.p5js.org/madebyemily/sketches/6qFjQcDug)
