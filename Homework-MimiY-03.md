@@ -32,6 +32,7 @@
 * Zan--[Blog](https://wp.nyu.edu/siyuan_zan/2019/12/11/final-project/)
 * Filmon --[code](https://editor.p5js.org/filmonabraham/sketches/OnYmA6Kc8)
 * Emily -- [Racing Thoughts Redesign](https://editor.p5js.org/madebyemily/sketches/6qFjQcDug), [Racing Thoughts Prime](https://editor.p5js.org/madebyemily/sketches/s02RKfUJS), [Photos](https://photos.app.goo.gl/YfgjkUTzdzKLqaN88)
+* Alvaro --[blog](https://www.notion.so/alvarolacouture/ICM-Final-ae48c5531e5245f19b632487896b7452) [code](https://github.com/lacouture100/ML4Web/tree/gh-pages/final)
 
 ***
 
